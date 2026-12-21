@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. 全売りシミュレーション｜ETH CAW 深掘りレポート</title>
+<meta name="description" content="Ethereum CAW（A Hunters Dream）のBalancer LBP参加者539アドレスを全量特定したオンチェーン調査レポート。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#f0b90b;--red:#f85149;--grn:#3fb950;--blu:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.65rem;line-height:1.4;margin:.4em 0}h2{font-size:1.3rem;border-bottom:2px solid var(--acc);padding-bottom:6px;margin-top:2.2em}h3{font-size:1.05rem;margin-top:1.6em;color:var(--acc)}
+a{color:var(--blu)}code{font-family:ui-monospace,monospace;font-size:.82em;word-break:break-all;background:#21262d;padding:1px 5px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.verdict{border:2px solid var(--acc)}
+.big{font-size:1.5rem;font-weight:800;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:12px 0;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:right}th{background:#21262d;text-align:center}td:first-child,th:first-child{text-align:left}
+.mut{color:var(--mut);font-size:.88rem}.red{color:var(--red);font-weight:700}.grn{color:var(--grn)}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--acc)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kv .card{margin:0;text-align:center}.kv .v{font-size:1.35rem;font-weight:800}
+small{color:var(--mut)}ul{padding-left:1.3em}
+
+/* Uniswap-like rounded UI: large radii, soft shadows, pill buttons (display layer only) */
+:root{--card:#171c26;--line:#262d3d}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1c2333 0,var(--bg) 60%)}
+.card{border-radius:24px;padding:20px 22px;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.verdict{border-radius:24px}
+.kv .card{border-radius:24px;padding:18px 14px}
+code{border-radius:999px;padding:2px 9px}
+table{border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+th,td{padding:9px 12px}
+.bar{border-radius:999px;height:16px}.bar i{border-radius:999px}
+.back{display:inline-block;margin:10px 0 4px;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.back:active{border-color:var(--acc)}
+.navfoot{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px}
+.navfoot a{color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:48%}
+.home{height:100dvh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;max-width:920px;margin:0 auto;box-sizing:border-box}
+.home h1{font-size:1.3rem;margin:.2em 0;line-height:1.4}
+.home .sub{color:var(--mut);font-size:.8rem;margin:2px 0 12px;line-height:1.55;overflow-wrap:anywhere}
+.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:0}
+.menu a{display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
+.menu a:active{border-color:var(--acc)}
+.menu .t{font-weight:800;font-size:.98rem;overflow-wrap:anywhere}
+.menu .d{color:var(--mut);font-size:.76rem;margin-top:3px;overflow-wrap:anywhere}
+.menu a.wide{grid-column:1/-1;border-color:var(--acc)}
+.home .foot{color:var(--mut);font-size:.72rem;margin-top:12px;line-height:1.55}
+@media (max-height:640px){.home h1{font-size:1.08rem}.home .sub{font-size:.74rem;margin-bottom:8px}.menu .t{font-size:.86rem}.menu .d{font-size:.7rem}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.home .foot{font-size:.66rem;margin-top:8px}}
+@media (max-width:380px){.menu{gap:8px}.menu a{padding:10px 12px;border-radius:20px}.home{padding:12px}}
+</style>
+</head>
+<body><div class="wrap">
+<a class="back" href="index.html">← 目次（ホーム）</a>
+<h2>5. 全売りシミュレーション</h2>
+<p>モデル: 主プールは定数積（x=308.2455 WETH、y=44.002兆CAW、手数料0.3%）。売却受取 <code>eth_out = x × 0.997·caw_in / (y + 0.997·caw_in)</code>。ETH価格は実測時 $1,518.13。「アービトラージあり」は、MEXC（USDT/USDC）・XT.COM・LBankの買い板（実測スナップショット）と主プールへ、限界価格が均等になるよう最適配分した場合です。CEX買い板はspot価格の50%以上で見ても合計約$23,681分しかなく、板は非常に薄いです。</p>
+<table>
+<tr><th>シナリオ</th><th>売却量</th><th>spot換算価値</th><th>アビなし受取／売後価格</th><th>アビあり受取／売後価格</th></tr>
+<tr><td><b>LBP組の現在保有を全売り</b></td><td>17.72兆</td><td>$188,450</td><td>$134,060 ／ $5.41e-9（−49.1%）</td><td>$143,424 ／ $5.88e-9（−44.7%）</td></tr>
+<tr><td>うち最大保有者1人（7.1兆）</td><td>7.1兆</td><td>$75,508</td><td>$64,849 ／ $7.89e-9（−25.8%）</td><td>$68,197 ／ $8.53e-9（−19.8%）</td></tr>
+<tr><td><b>LBP純購入量を今も持っていたら（仮定）</b></td><td>464.35兆</td><td>$4,938,326</td><td>$427,340 ／ $7.99e-11（−99.25%）</td><td>$451,797 ／ $9.13e-11（−99.14%）</td></tr>
+<tr><td>参考: ホルダー4位（21.842兆）全売り</td><td>21.842兆</td><td>$232,287</td><td>$154,921 ／ $4.75e-9（−55.3%）</td><td>$166,051 ／ $5.14e-9（−51.6%）</td></tr>
+<tr><td>参考: MEXCウォレット（95.987兆）全売り</td><td>95.987兆</td><td>$1,020,812</td><td>$320,563 ／ $1.05e-9（−90.1%）</td><td>$341,768 ／ $1.10e-9（−89.7%）</td></tr>
+</table>
+<h3>価格がどこまで落ちるのに何兆売ればいいか（主プールのみ）</h3>
+<table>
+<tr><th>売後価格</th><th>必要な売却量</th><th>spot換算</th></tr>
+<tr><td>90%（−10%）</td><td>2.38兆 CAW</td><td>$25,351</td></tr>
+<tr><td>75%（−25%）</td><td>6.82兆 CAW</td><td>$72,502</td></tr>
+<tr><td>50%（−50%）</td><td>18.25兆 CAW</td><td>$194,125</td></tr>
+<tr><td>25%（−75%）</td><td>44.07兆 CAW</td><td>$468,660</td></tr>
+<tr><td>10%（−90%）</td><td>95.29兆 CAW</td><td>$1,013,373</td></tr>
+<tr><td>1%（−99%）</td><td>396.61兆 CAW</td><td>$4,217,942</td></tr>
+</table>
+<p class="mut">注意: これは「今すぐ一括で売る」場合の計算です。時間をかけて売れば、新規買い手やアービトラージが板・プールを補充するため、実際の下落はこれより緩やかになり得ます。逆に、下落を見た他のホルダーの連鎖売りが起きれば、さらに深くなります。ガス代・MEVは含んでいません。</p>
+
+
+<div class="navfoot"><a href="04.html">← 4. 現在の価格と流動性プール</a><a href="06.html">6. 考察 →</a></div>
+</div></body></html>

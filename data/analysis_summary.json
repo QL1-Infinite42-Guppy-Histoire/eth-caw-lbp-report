@@ -1,0 +1,2290 @@
+{
+  "net_purchase_caw": "464350505683515.837",
+  "sets": {
+    "buyers539": {
+      "size": 539,
+      "direct_confirmed": {
+        "label": "direct confirmed",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "direct_estimated": {
+        "label": "direct estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "withdrawal_confirmed": {
+        "label": "withdrawal confirmed",
+        "senders": 1,
+        "transfers": 8,
+        "total_caw": "2692487455168.11743",
+        "pct_of_lbp_net_purchase": 0.5798394579553269,
+        "first_jst": "2022-04-19T12:11:53+09:00",
+        "last_jst": "2022-11-03T03:22:35+09:00"
+      },
+      "withdrawal_estimated": {
+        "label": "withdrawal estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "out_total": {
+        "label": "all out",
+        "senders": 525,
+        "transfers": 3004,
+        "total_caw": "855032772910513.6280580521756",
+        "pct_of_lbp_net_purchase": 184.13520873675378,
+        "first_jst": "2022-04-14T14:49:12+09:00",
+        "last_jst": "2026-07-15T12:26:35+09:00"
+      },
+      "in_total": {
+        "label": "all in",
+        "senders": 54,
+        "transfers": 3029,
+        "total_caw": "872755813792341.1744559465452",
+        "pct_of_lbp_net_purchase": 187.95194645210086,
+        "first_jst": "2022-04-14T14:44:51+09:00",
+        "last_jst": "2025-07-16T10:28:23+09:00"
+      }
+    },
+    "tx_from541": {
+      "size": 541,
+      "direct_confirmed": {
+        "label": "direct confirmed",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "direct_estimated": {
+        "label": "direct estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "withdrawal_confirmed": {
+        "label": "withdrawal confirmed",
+        "senders": 1,
+        "transfers": 8,
+        "total_caw": "2692487455168.11743",
+        "pct_of_lbp_net_purchase": 0.5798394579553269,
+        "first_jst": "2022-04-19T12:11:53+09:00",
+        "last_jst": "2022-11-03T03:22:35+09:00"
+      },
+      "withdrawal_estimated": {
+        "label": "withdrawal estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "out_total": {
+        "label": "all out",
+        "senders": 527,
+        "transfers": 3010,
+        "total_caw": "855090183692518.8632301043809",
+        "pct_of_lbp_net_purchase": 184.14757241059553,
+        "first_jst": "2022-04-14T14:49:12+09:00",
+        "last_jst": "2026-07-15T12:26:35+09:00"
+      },
+      "in_total": {
+        "label": "all in",
+        "senders": 54,
+        "transfers": 3037,
+        "total_caw": "872813224574346.4096279987504",
+        "pct_of_lbp_net_purchase": 187.9643101259426,
+        "first_jst": "2022-04-14T14:44:51+09:00",
+        "last_jst": "2025-07-16T10:28:23+09:00"
+      }
+    },
+    "final526": {
+      "size": 526,
+      "direct_confirmed": {
+        "label": "direct confirmed",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "direct_estimated": {
+        "label": "direct estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "withdrawal_confirmed": {
+        "label": "withdrawal confirmed",
+        "senders": 1,
+        "transfers": 8,
+        "total_caw": "2692487455168.11743",
+        "pct_of_lbp_net_purchase": 0.5798394579553269,
+        "first_jst": "2022-04-19T12:11:53+09:00",
+        "last_jst": "2022-11-03T03:22:35+09:00"
+      },
+      "withdrawal_estimated": {
+        "label": "withdrawal estimated",
+        "senders": 0,
+        "transfers": 0,
+        "total_caw": "0",
+        "pct_of_lbp_net_purchase": 0.0,
+        "first_jst": null,
+        "last_jst": null
+      },
+      "out_total": {
+        "label": "all out",
+        "senders": 522,
+        "transfers": 90842,
+        "total_caw": "2853269168022240.409170842315",
+        "pct_of_lbp_net_purchase": 614.4645333856755,
+        "first_jst": "2022-04-14T14:49:12+09:00",
+        "last_jst": "2026-12-21T17:44:47+09:00"
+      },
+      "in_total": {
+        "label": "all in",
+        "senders": 11331,
+        "transfers": 75644,
+        "total_caw": "2915047300866105.816292618507",
+        "pct_of_lbp_net_purchase": 627.7687361565822,
+        "first_jst": "2022-04-14T14:44:51+09:00",
+        "last_jst": "2026-12-21T19:14:59+09:00"
+      }
+    }
+  },
+  "direct_confirmed_by_exchange": {},
+  "direct_confirmed_by_year_jst": {},
+  "direct_confirmed_top_senders": [],
+  "direct_estimated_by_exchange": {},
+  "direct_estimated_by_year_jst": {},
+  "direct_estimated_top_senders": [],
+  "outflow_class_all": {
+    "dex": {
+      "label": "dex",
+      "senders": 148,
+      "transfers": 222,
+      "total_caw": "88891305206921.83294827407807",
+      "pct_of_lbp_net_purchase": 19.143148143249114,
+      "first_jst": "2022-04-14T14:49:12+09:00",
+      "last_jst": "2023-02-18T22:06:35+09:00"
+    },
+    "dex_pool": {
+      "label": "dex_pool",
+      "senders": 413,
+      "transfers": 2415,
+      "total_caw": "494570180737254.1542853751645",
+      "pct_of_lbp_net_purchase": 106.50794490021185,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2026-05-09T05:29:11+09:00"
+    },
+    "dex_router": {
+      "label": "dex_router",
+      "senders": 72,
+      "transfers": 190,
+      "total_caw": "93487992199281.98355666141713",
+      "pct_of_lbp_net_purchase": 20.133065659456815,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2025-07-23T03:32:35+09:00"
+    },
+    "lbp_internal": {
+      "label": "lbp_internal",
+      "senders": 8,
+      "transfers": 9,
+      "total_caw": "13299579829149.44435774585126",
+      "pct_of_lbp_net_purchase": 2.8641251955939393,
+      "first_jst": "2022-04-14T15:00:27+09:00",
+      "last_jst": "2022-04-22T10:19:45+09:00"
+    },
+    "unknown": {
+      "label": "unknown",
+      "senders": 92,
+      "transfers": 168,
+      "total_caw": "164783714937906.2129099956643",
+      "pct_of_lbp_net_purchase": 35.48692483824207,
+      "first_jst": "2022-04-14T14:59:43+09:00",
+      "last_jst": "2026-07-15T12:26:35+09:00"
+    }
+  },
+  "top_unknown_recipients_all": [
+    {
+      "address": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "label": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "11619599058812.61921523200443",
+      "pct_of_lbp_net_purchase": 2.502333671782864,
+      "first_jst": "2022-04-20T05:12:03+09:00",
+      "last_jst": "2022-04-20T05:13:49+09:00"
+    },
+    {
+      "address": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "label": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "9802951473731.741345831515138",
+      "pct_of_lbp_net_purchase": 2.111110325873764,
+      "first_jst": "2022-04-17T21:01:23+09:00",
+      "last_jst": "2022-04-17T21:07:11+09:00"
+    },
+    {
+      "address": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "label": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "8000776569839.222915771454717",
+      "pct_of_lbp_net_purchase": 1.723003737890243,
+      "first_jst": "2022-11-25T18:42:23+09:00",
+      "last_jst": "2022-12-04T07:43:11+09:00"
+    },
+    {
+      "address": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "label": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "7400000000000",
+      "pct_of_lbp_net_purchase": 1.5936237625298435,
+      "first_jst": "2026-07-15T12:19:59+09:00",
+      "last_jst": "2026-07-15T12:19:59+09:00"
+    },
+    {
+      "address": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "label": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6808474481544.918931632455850",
+      "pct_of_lbp_net_purchase": 1.4662360432929784,
+      "first_jst": "2022-04-19T14:28:39+09:00",
+      "last_jst": "2022-04-19T14:28:39+09:00"
+    },
+    {
+      "address": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "label": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "6249691824975.159158395418783",
+      "pct_of_lbp_net_purchase": 1.3458996487525565,
+      "first_jst": "2022-04-17T20:40:36+09:00",
+      "last_jst": "2022-04-20T12:23:09+09:00"
+    },
+    {
+      "address": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "label": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6166111214446.856076377792575",
+      "pct_of_lbp_net_purchase": 1.3279001829384138,
+      "first_jst": "2022-04-15T19:02:55+09:00",
+      "last_jst": "2022-04-15T19:02:55+09:00"
+    },
+    {
+      "address": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "label": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "senders": 2,
+      "transfers": 3,
+      "total_caw": "6069704272292.527255201962980",
+      "pct_of_lbp_net_purchase": 1.3071385080884166,
+      "first_jst": "2022-04-22T09:13:07+09:00",
+      "last_jst": "2022-04-22T10:23:16+09:00"
+    },
+    {
+      "address": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "label": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5999999999999.999609084211008",
+      "pct_of_lbp_net_purchase": 1.2921273750241973,
+      "first_jst": "2022-04-20T12:49:29+09:00",
+      "last_jst": "2022-04-20T12:49:29+09:00"
+    },
+    {
+      "address": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "label": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5114679639729.766892337606151",
+      "pct_of_lbp_net_purchase": 1.1014695961622887,
+      "first_jst": "2022-04-29T12:12:13+09:00",
+      "last_jst": "2022-04-29T12:12:13+09:00"
+    },
+    {
+      "address": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "label": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5000000000000",
+      "pct_of_lbp_net_purchase": 1.0767728125201645,
+      "first_jst": "2022-09-27T18:28:47+09:00",
+      "last_jst": "2022-09-27T18:28:47+09:00"
+    },
+    {
+      "address": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "label": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "4925017976674.087444011959674",
+      "pct_of_lbp_net_purchase": 1.0606250916911455,
+      "first_jst": "2022-08-24T05:39:33+09:00",
+      "last_jst": "2023-04-10T07:23:35+09:00"
+    },
+    {
+      "address": "0x150978d44df0279405e973338af271e6bca32071",
+      "label": "0x150978d44df0279405e973338af271e6bca32071",
+      "senders": 2,
+      "transfers": 2,
+      "total_caw": "4255406341062.061021938254480",
+      "pct_of_lbp_net_purchase": 0.9164211708563076,
+      "first_jst": "2022-04-18T01:59:10+09:00",
+      "last_jst": "2022-04-18T02:00:12+09:00"
+    },
+    {
+      "address": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "label": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4089591320169.462125427983428",
+      "pct_of_lbp_net_purchase": 0.8807121495753849,
+      "first_jst": "2022-06-05T04:33:23+09:00",
+      "last_jst": "2022-06-05T04:33:23+09:00"
+    },
+    {
+      "address": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "label": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4059085629517.309801972110568",
+      "pct_of_lbp_net_purchase": 0.8741426099111073,
+      "first_jst": "2022-05-31T22:48:24+09:00",
+      "last_jst": "2022-05-31T22:48:24+09:00"
+    },
+    {
+      "address": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "label": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:52:01+09:00",
+      "last_jst": "2022-04-18T00:52:01+09:00"
+    },
+    {
+      "address": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "label": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2023-08-11T01:21:47+09:00",
+      "last_jst": "2023-08-11T01:21:47+09:00"
+    },
+    {
+      "address": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "label": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "senders": 3,
+      "transfers": 3,
+      "total_caw": "3953131961515.764045149392208",
+      "pct_of_lbp_net_purchase": 0.8513250040929369,
+      "first_jst": "2022-04-20T07:59:54+09:00",
+      "last_jst": "2022-04-20T08:02:27+09:00"
+    },
+    {
+      "address": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "label": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3494825399253",
+      "pct_of_lbp_net_purchase": 0.752626594884112,
+      "first_jst": "2022-04-15T18:13:08+09:00",
+      "last_jst": "2022-04-15T18:13:08+09:00"
+    },
+    {
+      "address": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "label": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "senders": 3,
+      "transfers": 12,
+      "total_caw": "3388463634819.931639235480685",
+      "pct_of_lbp_net_purchase": 0.7297211036374716,
+      "first_jst": "2022-04-17T16:16:31+09:00",
+      "last_jst": "2022-06-04T19:35:09+09:00"
+    },
+    {
+      "address": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "label": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3000000000000",
+      "pct_of_lbp_net_purchase": 0.6460636875120987,
+      "first_jst": "2022-04-17T17:37:38+09:00",
+      "last_jst": "2022-04-17T17:37:38+09:00"
+    },
+    {
+      "address": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "label": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2743099622312.059753965988881",
+      "pct_of_lbp_net_purchase": 0.5907390190679915,
+      "first_jst": "2022-08-24T07:41:33+09:00",
+      "last_jst": "2022-08-24T07:41:33+09:00"
+    },
+    {
+      "address": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "label": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2646361531013.962771190707782",
+      "pct_of_lbp_net_purchase": 0.5699060297390147,
+      "first_jst": "2022-04-20T12:44:02+09:00",
+      "last_jst": "2022-04-20T12:44:02+09:00"
+    },
+    {
+      "address": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "label": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2641898540858.832378471237107",
+      "pct_of_lbp_net_purchase": 0.5689449044466968,
+      "first_jst": "2022-04-19T00:11:01+09:00",
+      "last_jst": "2022-04-19T00:11:01+09:00"
+    },
+    {
+      "address": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "label": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2619483095697.089350146556324",
+      "pct_of_lbp_net_purchase": 0.5641176360605564,
+      "first_jst": "2022-09-16T04:08:23+09:00",
+      "last_jst": "2022-09-16T04:08:23+09:00"
+    },
+    {
+      "address": "0x80393175383e928ca18872c18cf00e729bd7e4aa",
+      "label": "0x80393175383e928ca18872c18cf00e729bd7e4aa",
+      "senders": 1,
+      "transfers": 8,
+      "total_caw": "2338935569454.774752767671924",
+      "pct_of_lbp_net_purchase": 0.5037004462850541,
+      "first_jst": "2022-04-23T07:26:10+09:00",
+      "last_jst": "2022-10-24T08:58:59+09:00"
+    },
+    {
+      "address": "0xa54b2d11b2c0d95f6cd36fecc65da62986146b3e",
+      "label": "0xa54b2d11b2c0d95f6cd36fecc65da62986146b3e",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2300000000000",
+      "pct_of_lbp_net_purchase": 0.4953154937592757,
+      "first_jst": "2022-04-20T07:42:42+09:00",
+      "last_jst": "2022-04-20T07:42:42+09:00"
+    },
+    {
+      "address": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "label": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "2116741791378.092125466664391",
+      "pct_of_lbp_net_purchase": 0.4558500024162319,
+      "first_jst": "2022-04-17T04:34:27+09:00",
+      "last_jst": "2022-04-17T04:40:22+09:00"
+    },
+    {
+      "address": "0x324fb75405bcf380edc53cbe8bc94c5895443e2b",
+      "label": "0x324fb75405bcf380edc53cbe8bc94c5895443e2b",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "2085368708490.077555888197869",
+      "pct_of_lbp_net_purchase": 0.4490936658764808,
+      "first_jst": "2022-08-24T16:27:42+09:00",
+      "last_jst": "2024-02-10T16:22:23+09:00"
+    },
+    {
+      "address": "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc",
+      "label": "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2037713802676.977462540491175",
+      "pct_of_lbp_net_purchase": 0.4388309644839297,
+      "first_jst": "2024-02-16T03:14:59+09:00",
+      "last_jst": "2024-02-16T03:14:59+09:00"
+    }
+  ],
+  "top_recipients_all": [
+    {
+      "address": "0x7a809081f991ecfe0ab2727c7e90d2ad7c2e411e",
+      "class": "dex_pool",
+      "label": "0x7a809081f991ecfe0ab2727c7e90d2ad7c2e411e",
+      "senders": 373,
+      "transfers": 1800,
+      "total_caw": "454206335236843.0015852164158",
+      "pct_of_lbp_net_purchase": 97.81540661149043,
+      "first_jst": "2022-04-17T15:04:10+09:00",
+      "last_jst": "2022-10-24T10:22:35+09:00"
+    },
+    {
+      "address": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "class": "dex",
+      "label": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "senders": 148,
+      "transfers": 222,
+      "total_caw": "88891305206921.83294827407807",
+      "pct_of_lbp_net_purchase": 19.143148143249114,
+      "first_jst": "2022-04-14T14:49:12+09:00",
+      "last_jst": "2023-02-18T22:06:35+09:00"
+    },
+    {
+      "address": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "class": "dex_router",
+      "label": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "senders": 31,
+      "transfers": 90,
+      "total_caw": "50495642711431.16634015283119",
+      "pct_of_lbp_net_purchase": 10.874467044480216,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2025-07-23T03:32:35+09:00"
+    },
+    {
+      "address": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "class": "dex_router",
+      "label": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "senders": 33,
+      "transfers": 61,
+      "total_caw": "32428079924418.33332351940907",
+      "pct_of_lbp_net_purchase": 6.983534964968923,
+      "first_jst": "2022-04-14T14:52:00+09:00",
+      "last_jst": "2022-05-30T22:36:42+09:00"
+    },
+    {
+      "address": "0x92ffbf968a1fbd766f94dcb495f2b39cc2bca7e3",
+      "class": "dex_pool",
+      "label": "0x92ffbf968a1fbd766f94dcb495f2b39cc2bca7e3",
+      "senders": 213,
+      "transfers": 474,
+      "total_caw": "21613931109594.83088038777496",
+      "pct_of_lbp_net_purchase": 4.654658678099102,
+      "first_jst": "2022-04-17T15:15:55+09:00",
+      "last_jst": "2022-10-30T17:16:11+09:00"
+    },
+    {
+      "address": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "class": "dex_pool",
+      "label": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "senders": 44,
+      "transfers": 104,
+      "total_caw": "18331351278279.63698710275063",
+      "pct_of_lbp_net_purchase": 3.9477401346416556,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2026-05-09T05:29:11+09:00"
+    },
+    {
+      "address": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "class": "unknown",
+      "label": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "11619599058812.61921523200443",
+      "pct_of_lbp_net_purchase": 2.502333671782864,
+      "first_jst": "2022-04-20T05:12:03+09:00",
+      "last_jst": "2022-04-20T05:13:49+09:00"
+    },
+    {
+      "address": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "class": "unknown",
+      "label": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "9802951473731.741345831515138",
+      "pct_of_lbp_net_purchase": 2.111110325873764,
+      "first_jst": "2022-04-17T21:01:23+09:00",
+      "last_jst": "2022-04-17T21:07:11+09:00"
+    },
+    {
+      "address": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "class": "unknown",
+      "label": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "8000776569839.222915771454717",
+      "pct_of_lbp_net_purchase": 1.723003737890243,
+      "first_jst": "2022-11-25T18:42:23+09:00",
+      "last_jst": "2022-12-04T07:43:11+09:00"
+    },
+    {
+      "address": "0xb2853058c4fd161aef194ec908958796050d4591",
+      "class": "lbp_internal",
+      "label": "0xb2853058c4fd161aef194ec908958796050d4591",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "8000000000000",
+      "pct_of_lbp_net_purchase": 1.7228365000322632,
+      "first_jst": "2022-04-16T17:41:17+09:00",
+      "last_jst": "2022-04-16T17:42:02+09:00"
+    },
+    {
+      "address": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "class": "unknown",
+      "label": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "7400000000000",
+      "pct_of_lbp_net_purchase": 1.5936237625298435,
+      "first_jst": "2026-07-15T12:19:59+09:00",
+      "last_jst": "2026-07-15T12:19:59+09:00"
+    },
+    {
+      "address": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+      "class": "dex_router",
+      "label": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+      "senders": 2,
+      "transfers": 8,
+      "total_caw": "6948379087182.753096860485148",
+      "pct_of_lbp_net_purchase": 1.4963651384324133,
+      "first_jst": "2022-04-19T05:59:38+09:00",
+      "last_jst": "2022-04-21T15:17:00+09:00"
+    },
+    {
+      "address": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "class": "unknown",
+      "label": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6808474481544.918931632455850",
+      "pct_of_lbp_net_purchase": 1.4662360432929784,
+      "first_jst": "2022-04-19T14:28:39+09:00",
+      "last_jst": "2022-04-19T14:28:39+09:00"
+    },
+    {
+      "address": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "class": "unknown",
+      "label": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "6249691824975.159158395418783",
+      "pct_of_lbp_net_purchase": 1.3458996487525565,
+      "first_jst": "2022-04-17T20:40:36+09:00",
+      "last_jst": "2022-04-20T12:23:09+09:00"
+    },
+    {
+      "address": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "class": "unknown",
+      "label": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6166111214446.856076377792575",
+      "pct_of_lbp_net_purchase": 1.3279001829384138,
+      "first_jst": "2022-04-15T19:02:55+09:00",
+      "last_jst": "2022-04-15T19:02:55+09:00"
+    },
+    {
+      "address": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "class": "unknown",
+      "label": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "senders": 2,
+      "transfers": 3,
+      "total_caw": "6069704272292.527255201962980",
+      "pct_of_lbp_net_purchase": 1.3071385080884166,
+      "first_jst": "2022-04-22T09:13:07+09:00",
+      "last_jst": "2022-04-22T10:23:16+09:00"
+    },
+    {
+      "address": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "class": "unknown",
+      "label": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5999999999999.999609084211008",
+      "pct_of_lbp_net_purchase": 1.2921273750241973,
+      "first_jst": "2022-04-20T12:49:29+09:00",
+      "last_jst": "2022-04-20T12:49:29+09:00"
+    },
+    {
+      "address": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "class": "unknown",
+      "label": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5114679639729.766892337606151",
+      "pct_of_lbp_net_purchase": 1.1014695961622887,
+      "first_jst": "2022-04-29T12:12:13+09:00",
+      "last_jst": "2022-04-29T12:12:13+09:00"
+    },
+    {
+      "address": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "class": "unknown",
+      "label": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5000000000000",
+      "pct_of_lbp_net_purchase": 1.0767728125201645,
+      "first_jst": "2022-09-27T18:28:47+09:00",
+      "last_jst": "2022-09-27T18:28:47+09:00"
+    },
+    {
+      "address": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "class": "unknown",
+      "label": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "4925017976674.087444011959674",
+      "pct_of_lbp_net_purchase": 1.0606250916911455,
+      "first_jst": "2022-08-24T05:39:33+09:00",
+      "last_jst": "2023-04-10T07:23:35+09:00"
+    },
+    {
+      "address": "0x150978d44df0279405e973338af271e6bca32071",
+      "class": "unknown",
+      "label": "0x150978d44df0279405e973338af271e6bca32071",
+      "senders": 2,
+      "transfers": 2,
+      "total_caw": "4255406341062.061021938254480",
+      "pct_of_lbp_net_purchase": 0.9164211708563076,
+      "first_jst": "2022-04-18T01:59:10+09:00",
+      "last_jst": "2022-04-18T02:00:12+09:00"
+    },
+    {
+      "address": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "class": "unknown",
+      "label": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4089591320169.462125427983428",
+      "pct_of_lbp_net_purchase": 0.8807121495753849,
+      "first_jst": "2022-06-05T04:33:23+09:00",
+      "last_jst": "2022-06-05T04:33:23+09:00"
+    },
+    {
+      "address": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "class": "unknown",
+      "label": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4059085629517.309801972110568",
+      "pct_of_lbp_net_purchase": 0.8741426099111073,
+      "first_jst": "2022-05-31T22:48:24+09:00",
+      "last_jst": "2022-05-31T22:48:24+09:00"
+    },
+    {
+      "address": "0x71dfa6382e6d4b5da9355b4177833acfe3a83c9b",
+      "class": "lbp_internal",
+      "label": "0x71dfa6382e6d4b5da9355b4177833acfe3a83c9b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:10:59+09:00",
+      "last_jst": "2022-04-18T00:10:59+09:00"
+    },
+    {
+      "address": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "class": "unknown",
+      "label": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:52:01+09:00",
+      "last_jst": "2022-04-18T00:52:01+09:00"
+    },
+    {
+      "address": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "class": "unknown",
+      "label": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2023-08-11T01:21:47+09:00",
+      "last_jst": "2023-08-11T01:21:47+09:00"
+    },
+    {
+      "address": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "class": "unknown",
+      "label": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "senders": 3,
+      "transfers": 3,
+      "total_caw": "3953131961515.764045149392208",
+      "pct_of_lbp_net_purchase": 0.8513250040929369,
+      "first_jst": "2022-04-20T07:59:54+09:00",
+      "last_jst": "2022-04-20T08:02:27+09:00"
+    },
+    {
+      "address": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "class": "unknown",
+      "label": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3494825399253",
+      "pct_of_lbp_net_purchase": 0.752626594884112,
+      "first_jst": "2022-04-15T18:13:08+09:00",
+      "last_jst": "2022-04-15T18:13:08+09:00"
+    },
+    {
+      "address": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "class": "unknown",
+      "label": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "senders": 3,
+      "transfers": 12,
+      "total_caw": "3388463634819.931639235480685",
+      "pct_of_lbp_net_purchase": 0.7297211036374716,
+      "first_jst": "2022-04-17T16:16:31+09:00",
+      "last_jst": "2022-06-04T19:35:09+09:00"
+    },
+    {
+      "address": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "class": "unknown",
+      "label": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3000000000000",
+      "pct_of_lbp_net_purchase": 0.6460636875120987,
+      "first_jst": "2022-04-17T17:37:38+09:00",
+      "last_jst": "2022-04-17T17:37:38+09:00"
+    }
+  ],
+  "outflow_class_post_lbp": {
+    "dex": {
+      "label": "dex",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "74961903058.38963450642153882",
+      "pct_of_lbp_net_purchase": 0.016143387837609227,
+      "first_jst": "2023-02-18T21:59:11+09:00",
+      "last_jst": "2023-02-18T22:06:35+09:00"
+    },
+    "dex_pool": {
+      "label": "dex_pool",
+      "senders": 412,
+      "transfers": 2410,
+      "total_caw": "494556568535165.6391005541446",
+      "pct_of_lbp_net_purchase": 106.50501345038636,
+      "first_jst": "2022-04-17T15:04:10+09:00",
+      "last_jst": "2026-05-09T05:29:11+09:00"
+    },
+    "dex_router": {
+      "label": "dex_router",
+      "senders": 47,
+      "transfers": 155,
+      "total_caw": "77420845036900.97475331943243",
+      "pct_of_lbp_net_purchase": 16.672932211614338,
+      "first_jst": "2022-04-17T14:51:27+09:00",
+      "last_jst": "2025-07-23T03:32:35+09:00"
+    },
+    "lbp_internal": {
+      "label": "lbp_internal",
+      "senders": 4,
+      "transfers": 4,
+      "total_caw": "4599216312115.087829158847209",
+      "pct_of_lbp_net_purchase": 0.9904622167569564,
+      "first_jst": "2022-04-17T15:34:55+09:00",
+      "last_jst": "2022-04-22T10:19:45+09:00"
+    },
+    "unknown": {
+      "label": "unknown",
+      "senders": 87,
+      "transfers": 158,
+      "total_caw": "150901324587897.0330776162147",
+      "pct_of_lbp_net_purchase": 32.49728873790563,
+      "first_jst": "2022-04-17T14:50:30+09:00",
+      "last_jst": "2026-07-15T12:26:35+09:00"
+    }
+  },
+  "top_unknown_recipients_post_lbp": [
+    {
+      "address": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "label": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "11619599058812.61921523200443",
+      "pct_of_lbp_net_purchase": 2.502333671782864,
+      "first_jst": "2022-04-20T05:12:03+09:00",
+      "last_jst": "2022-04-20T05:13:49+09:00"
+    },
+    {
+      "address": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "label": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "9802951473731.741345831515138",
+      "pct_of_lbp_net_purchase": 2.111110325873764,
+      "first_jst": "2022-04-17T21:01:23+09:00",
+      "last_jst": "2022-04-17T21:07:11+09:00"
+    },
+    {
+      "address": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "label": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "8000776569839.222915771454717",
+      "pct_of_lbp_net_purchase": 1.723003737890243,
+      "first_jst": "2022-11-25T18:42:23+09:00",
+      "last_jst": "2022-12-04T07:43:11+09:00"
+    },
+    {
+      "address": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "label": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "7400000000000",
+      "pct_of_lbp_net_purchase": 1.5936237625298435,
+      "first_jst": "2026-07-15T12:19:59+09:00",
+      "last_jst": "2026-07-15T12:19:59+09:00"
+    },
+    {
+      "address": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "label": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6808474481544.918931632455850",
+      "pct_of_lbp_net_purchase": 1.4662360432929784,
+      "first_jst": "2022-04-19T14:28:39+09:00",
+      "last_jst": "2022-04-19T14:28:39+09:00"
+    },
+    {
+      "address": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "label": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "6249691824975.159158395418783",
+      "pct_of_lbp_net_purchase": 1.3458996487525565,
+      "first_jst": "2022-04-17T20:40:36+09:00",
+      "last_jst": "2022-04-20T12:23:09+09:00"
+    },
+    {
+      "address": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "label": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "senders": 2,
+      "transfers": 3,
+      "total_caw": "6069704272292.527255201962980",
+      "pct_of_lbp_net_purchase": 1.3071385080884166,
+      "first_jst": "2022-04-22T09:13:07+09:00",
+      "last_jst": "2022-04-22T10:23:16+09:00"
+    },
+    {
+      "address": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "label": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5999999999999.999609084211008",
+      "pct_of_lbp_net_purchase": 1.2921273750241973,
+      "first_jst": "2022-04-20T12:49:29+09:00",
+      "last_jst": "2022-04-20T12:49:29+09:00"
+    },
+    {
+      "address": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "label": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5114679639729.766892337606151",
+      "pct_of_lbp_net_purchase": 1.1014695961622887,
+      "first_jst": "2022-04-29T12:12:13+09:00",
+      "last_jst": "2022-04-29T12:12:13+09:00"
+    },
+    {
+      "address": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "label": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5000000000000",
+      "pct_of_lbp_net_purchase": 1.0767728125201645,
+      "first_jst": "2022-09-27T18:28:47+09:00",
+      "last_jst": "2022-09-27T18:28:47+09:00"
+    },
+    {
+      "address": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "label": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "4925017976674.087444011959674",
+      "pct_of_lbp_net_purchase": 1.0606250916911455,
+      "first_jst": "2022-08-24T05:39:33+09:00",
+      "last_jst": "2023-04-10T07:23:35+09:00"
+    },
+    {
+      "address": "0x150978d44df0279405e973338af271e6bca32071",
+      "label": "0x150978d44df0279405e973338af271e6bca32071",
+      "senders": 2,
+      "transfers": 2,
+      "total_caw": "4255406341062.061021938254480",
+      "pct_of_lbp_net_purchase": 0.9164211708563076,
+      "first_jst": "2022-04-18T01:59:10+09:00",
+      "last_jst": "2022-04-18T02:00:12+09:00"
+    },
+    {
+      "address": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "label": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4089591320169.462125427983428",
+      "pct_of_lbp_net_purchase": 0.8807121495753849,
+      "first_jst": "2022-06-05T04:33:23+09:00",
+      "last_jst": "2022-06-05T04:33:23+09:00"
+    },
+    {
+      "address": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "label": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4059085629517.309801972110568",
+      "pct_of_lbp_net_purchase": 0.8741426099111073,
+      "first_jst": "2022-05-31T22:48:24+09:00",
+      "last_jst": "2022-05-31T22:48:24+09:00"
+    },
+    {
+      "address": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "label": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:52:01+09:00",
+      "last_jst": "2022-04-18T00:52:01+09:00"
+    },
+    {
+      "address": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "label": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2023-08-11T01:21:47+09:00",
+      "last_jst": "2023-08-11T01:21:47+09:00"
+    },
+    {
+      "address": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "label": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "senders": 3,
+      "transfers": 3,
+      "total_caw": "3953131961515.764045149392208",
+      "pct_of_lbp_net_purchase": 0.8513250040929369,
+      "first_jst": "2022-04-20T07:59:54+09:00",
+      "last_jst": "2022-04-20T08:02:27+09:00"
+    },
+    {
+      "address": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "label": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "senders": 3,
+      "transfers": 12,
+      "total_caw": "3388463634819.931639235480685",
+      "pct_of_lbp_net_purchase": 0.7297211036374716,
+      "first_jst": "2022-04-17T16:16:31+09:00",
+      "last_jst": "2022-06-04T19:35:09+09:00"
+    },
+    {
+      "address": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "label": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3000000000000",
+      "pct_of_lbp_net_purchase": 0.6460636875120987,
+      "first_jst": "2022-04-17T17:37:38+09:00",
+      "last_jst": "2022-04-17T17:37:38+09:00"
+    },
+    {
+      "address": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "label": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2743099622312.059753965988881",
+      "pct_of_lbp_net_purchase": 0.5907390190679915,
+      "first_jst": "2022-08-24T07:41:33+09:00",
+      "last_jst": "2022-08-24T07:41:33+09:00"
+    },
+    {
+      "address": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "label": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2646361531013.962771190707782",
+      "pct_of_lbp_net_purchase": 0.5699060297390147,
+      "first_jst": "2022-04-20T12:44:02+09:00",
+      "last_jst": "2022-04-20T12:44:02+09:00"
+    },
+    {
+      "address": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "label": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2641898540858.832378471237107",
+      "pct_of_lbp_net_purchase": 0.5689449044466968,
+      "first_jst": "2022-04-19T00:11:01+09:00",
+      "last_jst": "2022-04-19T00:11:01+09:00"
+    },
+    {
+      "address": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "label": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2619483095697.089350146556324",
+      "pct_of_lbp_net_purchase": 0.5641176360605564,
+      "first_jst": "2022-09-16T04:08:23+09:00",
+      "last_jst": "2022-09-16T04:08:23+09:00"
+    },
+    {
+      "address": "0x80393175383e928ca18872c18cf00e729bd7e4aa",
+      "label": "0x80393175383e928ca18872c18cf00e729bd7e4aa",
+      "senders": 1,
+      "transfers": 8,
+      "total_caw": "2338935569454.774752767671924",
+      "pct_of_lbp_net_purchase": 0.5037004462850541,
+      "first_jst": "2022-04-23T07:26:10+09:00",
+      "last_jst": "2022-10-24T08:58:59+09:00"
+    },
+    {
+      "address": "0xa54b2d11b2c0d95f6cd36fecc65da62986146b3e",
+      "label": "0xa54b2d11b2c0d95f6cd36fecc65da62986146b3e",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2300000000000",
+      "pct_of_lbp_net_purchase": 0.4953154937592757,
+      "first_jst": "2022-04-20T07:42:42+09:00",
+      "last_jst": "2022-04-20T07:42:42+09:00"
+    },
+    {
+      "address": "0x324fb75405bcf380edc53cbe8bc94c5895443e2b",
+      "label": "0x324fb75405bcf380edc53cbe8bc94c5895443e2b",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "2085368708490.077555888197869",
+      "pct_of_lbp_net_purchase": 0.4490936658764808,
+      "first_jst": "2022-08-24T16:27:42+09:00",
+      "last_jst": "2024-02-10T16:22:23+09:00"
+    },
+    {
+      "address": "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc",
+      "label": "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2037713802676.977462540491175",
+      "pct_of_lbp_net_purchase": 0.4388309644839297,
+      "first_jst": "2024-02-16T03:14:59+09:00",
+      "last_jst": "2024-02-16T03:14:59+09:00"
+    },
+    {
+      "address": "0x54ce7837e506e0f29de11a3b7eecab3fd99f2a20",
+      "label": "0x54ce7837e506e0f29de11a3b7eecab3fd99f2a20",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2000000000000",
+      "pct_of_lbp_net_purchase": 0.4307091250080658,
+      "first_jst": "2022-04-17T16:33:40+09:00",
+      "last_jst": "2022-04-17T16:33:40+09:00"
+    },
+    {
+      "address": "0x689209519e78947d52b862748e059fad1238d689",
+      "label": "0x689209519e78947d52b862748e059fad1238d689",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "1960930775001.970955917877823",
+      "pct_of_lbp_net_purchase": 0.42229538915124365,
+      "first_jst": "2022-04-19T18:37:36+09:00",
+      "last_jst": "2022-04-19T18:37:36+09:00"
+    },
+    {
+      "address": "0x327304fd15d1c96af09d41444c64da7a05ed87c7",
+      "label": "0x327304fd15d1c96af09d41444c64da7a05ed87c7",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "1519184000000",
+      "pct_of_lbp_net_purchase": 0.32716320568312673,
+      "first_jst": "2022-04-19T08:36:47+09:00",
+      "last_jst": "2022-04-19T12:58:24+09:00"
+    }
+  ],
+  "top_recipients_post_lbp": [
+    {
+      "address": "0x7a809081f991ecfe0ab2727c7e90d2ad7c2e411e",
+      "class": "dex_pool",
+      "label": "0x7a809081f991ecfe0ab2727c7e90d2ad7c2e411e",
+      "senders": 373,
+      "transfers": 1800,
+      "total_caw": "454206335236843.0015852164158",
+      "pct_of_lbp_net_purchase": 97.81540661149043,
+      "first_jst": "2022-04-17T15:04:10+09:00",
+      "last_jst": "2022-10-24T10:22:35+09:00"
+    },
+    {
+      "address": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "class": "dex_router",
+      "label": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "senders": 22,
+      "transfers": 77,
+      "total_caw": "40178101719805.28612476741963",
+      "pct_of_lbp_net_purchase": 8.652537518111199,
+      "first_jst": "2022-04-17T16:16:31+09:00",
+      "last_jst": "2025-07-23T03:32:35+09:00"
+    },
+    {
+      "address": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "class": "dex_router",
+      "label": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "senders": 17,
+      "transfers": 40,
+      "total_caw": "26681375102743.21504786611415",
+      "pct_of_lbp_net_purchase": 5.7459558622572615,
+      "first_jst": "2022-04-17T14:51:27+09:00",
+      "last_jst": "2022-05-30T22:36:42+09:00"
+    },
+    {
+      "address": "0x92ffbf968a1fbd766f94dcb495f2b39cc2bca7e3",
+      "class": "dex_pool",
+      "label": "0x92ffbf968a1fbd766f94dcb495f2b39cc2bca7e3",
+      "senders": 213,
+      "transfers": 474,
+      "total_caw": "21613931109594.83088038777496",
+      "pct_of_lbp_net_purchase": 4.654658678099102,
+      "first_jst": "2022-04-17T15:15:55+09:00",
+      "last_jst": "2022-10-30T17:16:11+09:00"
+    },
+    {
+      "address": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "class": "dex_pool",
+      "label": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "senders": 42,
+      "transfers": 99,
+      "total_caw": "18317739076191.12180228173077",
+      "pct_of_lbp_net_purchase": 3.944808684816167,
+      "first_jst": "2022-04-17T15:09:58+09:00",
+      "last_jst": "2026-05-09T05:29:11+09:00"
+    },
+    {
+      "address": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "class": "unknown",
+      "label": "0x41caa865ddaf0f70e26317a1b4d917013c5c492c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "11619599058812.61921523200443",
+      "pct_of_lbp_net_purchase": 2.502333671782864,
+      "first_jst": "2022-04-20T05:12:03+09:00",
+      "last_jst": "2022-04-20T05:13:49+09:00"
+    },
+    {
+      "address": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "class": "unknown",
+      "label": "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "9802951473731.741345831515138",
+      "pct_of_lbp_net_purchase": 2.111110325873764,
+      "first_jst": "2022-04-17T21:01:23+09:00",
+      "last_jst": "2022-04-17T21:07:11+09:00"
+    },
+    {
+      "address": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "class": "unknown",
+      "label": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+      "senders": 1,
+      "transfers": 3,
+      "total_caw": "8000776569839.222915771454717",
+      "pct_of_lbp_net_purchase": 1.723003737890243,
+      "first_jst": "2022-11-25T18:42:23+09:00",
+      "last_jst": "2022-12-04T07:43:11+09:00"
+    },
+    {
+      "address": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "class": "unknown",
+      "label": "0xebe76cd1647c9f585a635d7eb4794645e3521c2b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "7400000000000",
+      "pct_of_lbp_net_purchase": 1.5936237625298435,
+      "first_jst": "2026-07-15T12:19:59+09:00",
+      "last_jst": "2026-07-15T12:19:59+09:00"
+    },
+    {
+      "address": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+      "class": "dex_router",
+      "label": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+      "senders": 2,
+      "transfers": 8,
+      "total_caw": "6948379087182.753096860485148",
+      "pct_of_lbp_net_purchase": 1.4963651384324133,
+      "first_jst": "2022-04-19T05:59:38+09:00",
+      "last_jst": "2022-04-21T15:17:00+09:00"
+    },
+    {
+      "address": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "class": "unknown",
+      "label": "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6808474481544.918931632455850",
+      "pct_of_lbp_net_purchase": 1.4662360432929784,
+      "first_jst": "2022-04-19T14:28:39+09:00",
+      "last_jst": "2022-04-19T14:28:39+09:00"
+    },
+    {
+      "address": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "class": "unknown",
+      "label": "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "6249691824975.159158395418783",
+      "pct_of_lbp_net_purchase": 1.3458996487525565,
+      "first_jst": "2022-04-17T20:40:36+09:00",
+      "last_jst": "2022-04-20T12:23:09+09:00"
+    },
+    {
+      "address": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "class": "unknown",
+      "label": "0x40ecac52dde50014de891bd09811e5579c18f9ca",
+      "senders": 2,
+      "transfers": 3,
+      "total_caw": "6069704272292.527255201962980",
+      "pct_of_lbp_net_purchase": 1.3071385080884166,
+      "first_jst": "2022-04-22T09:13:07+09:00",
+      "last_jst": "2022-04-22T10:23:16+09:00"
+    },
+    {
+      "address": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "class": "unknown",
+      "label": "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5999999999999.999609084211008",
+      "pct_of_lbp_net_purchase": 1.2921273750241973,
+      "first_jst": "2022-04-20T12:49:29+09:00",
+      "last_jst": "2022-04-20T12:49:29+09:00"
+    },
+    {
+      "address": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "class": "unknown",
+      "label": "0xc19b19452ba2651321747014adb5b43b9b0170fe",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5114679639729.766892337606151",
+      "pct_of_lbp_net_purchase": 1.1014695961622887,
+      "first_jst": "2022-04-29T12:12:13+09:00",
+      "last_jst": "2022-04-29T12:12:13+09:00"
+    },
+    {
+      "address": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "class": "unknown",
+      "label": "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "5000000000000",
+      "pct_of_lbp_net_purchase": 1.0767728125201645,
+      "first_jst": "2022-09-27T18:28:47+09:00",
+      "last_jst": "2022-09-27T18:28:47+09:00"
+    },
+    {
+      "address": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "class": "unknown",
+      "label": "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "4925017976674.087444011959674",
+      "pct_of_lbp_net_purchase": 1.0606250916911455,
+      "first_jst": "2022-08-24T05:39:33+09:00",
+      "last_jst": "2023-04-10T07:23:35+09:00"
+    },
+    {
+      "address": "0x150978d44df0279405e973338af271e6bca32071",
+      "class": "unknown",
+      "label": "0x150978d44df0279405e973338af271e6bca32071",
+      "senders": 2,
+      "transfers": 2,
+      "total_caw": "4255406341062.061021938254480",
+      "pct_of_lbp_net_purchase": 0.9164211708563076,
+      "first_jst": "2022-04-18T01:59:10+09:00",
+      "last_jst": "2022-04-18T02:00:12+09:00"
+    },
+    {
+      "address": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "class": "unknown",
+      "label": "0x736eeb64cbae5b906a0b60cdb8ea89364c717867",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4089591320169.462125427983428",
+      "pct_of_lbp_net_purchase": 0.8807121495753849,
+      "first_jst": "2022-06-05T04:33:23+09:00",
+      "last_jst": "2022-06-05T04:33:23+09:00"
+    },
+    {
+      "address": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "class": "unknown",
+      "label": "0x6c7e47615a8932437285d93020a1421d7503293d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4059085629517.309801972110568",
+      "pct_of_lbp_net_purchase": 0.8741426099111073,
+      "first_jst": "2022-05-31T22:48:24+09:00",
+      "last_jst": "2022-05-31T22:48:24+09:00"
+    },
+    {
+      "address": "0x71dfa6382e6d4b5da9355b4177833acfe3a83c9b",
+      "class": "lbp_internal",
+      "label": "0x71dfa6382e6d4b5da9355b4177833acfe3a83c9b",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:10:59+09:00",
+      "last_jst": "2022-04-18T00:10:59+09:00"
+    },
+    {
+      "address": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "class": "unknown",
+      "label": "0x781e0430e9df3c205b423ce63afa288ddfdf31f1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2022-04-18T00:52:01+09:00",
+      "last_jst": "2022-04-18T00:52:01+09:00"
+    },
+    {
+      "address": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "class": "unknown",
+      "label": "0xa295a5197df4faa270693a9aa22e64451f86570d",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "4000000000000",
+      "pct_of_lbp_net_purchase": 0.8614182500161316,
+      "first_jst": "2023-08-11T01:21:47+09:00",
+      "last_jst": "2023-08-11T01:21:47+09:00"
+    },
+    {
+      "address": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "class": "unknown",
+      "label": "0x69aabc1611fb2993e16202164ccc9e74efddb5b4",
+      "senders": 3,
+      "transfers": 3,
+      "total_caw": "3953131961515.764045149392208",
+      "pct_of_lbp_net_purchase": 0.8513250040929369,
+      "first_jst": "2022-04-20T07:59:54+09:00",
+      "last_jst": "2022-04-20T08:02:27+09:00"
+    },
+    {
+      "address": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "class": "unknown",
+      "label": "0xa356867fdcea8e71aeaf87805808803806231fdc",
+      "senders": 3,
+      "transfers": 12,
+      "total_caw": "3388463634819.931639235480685",
+      "pct_of_lbp_net_purchase": 0.7297211036374716,
+      "first_jst": "2022-04-17T16:16:31+09:00",
+      "last_jst": "2022-06-04T19:35:09+09:00"
+    },
+    {
+      "address": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "class": "unknown",
+      "label": "0x51f1c44865113870dc6badcfca25fcaad6eef1b5",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3000000000000",
+      "pct_of_lbp_net_purchase": 0.6460636875120987,
+      "first_jst": "2022-04-17T17:37:38+09:00",
+      "last_jst": "2022-04-17T17:37:38+09:00"
+    },
+    {
+      "address": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "class": "unknown",
+      "label": "0x981ed8a115cf952c6db7a789c577faf477ffb9a1",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2743099622312.059753965988881",
+      "pct_of_lbp_net_purchase": 0.5907390190679915,
+      "first_jst": "2022-08-24T07:41:33+09:00",
+      "last_jst": "2022-08-24T07:41:33+09:00"
+    },
+    {
+      "address": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "class": "unknown",
+      "label": "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2646361531013.962771190707782",
+      "pct_of_lbp_net_purchase": 0.5699060297390147,
+      "first_jst": "2022-04-20T12:44:02+09:00",
+      "last_jst": "2022-04-20T12:44:02+09:00"
+    },
+    {
+      "address": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "class": "unknown",
+      "label": "0x934aa65a9199624349b7df38f307cf5ec17cfaae",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2641898540858.832378471237107",
+      "pct_of_lbp_net_purchase": 0.5689449044466968,
+      "first_jst": "2022-04-19T00:11:01+09:00",
+      "last_jst": "2022-04-19T00:11:01+09:00"
+    },
+    {
+      "address": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "class": "unknown",
+      "label": "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2619483095697.089350146556324",
+      "pct_of_lbp_net_purchase": 0.5641176360605564,
+      "first_jst": "2022-09-16T04:08:23+09:00",
+      "last_jst": "2022-09-16T04:08:23+09:00"
+    }
+  ],
+  "outflow_class_during_lbp": {
+    "dex": {
+      "label": "dex",
+      "senders": 147,
+      "transfers": 220,
+      "total_caw": "88816343303863.44331376765653",
+      "pct_of_lbp_net_purchase": 19.127004755411505,
+      "first_jst": "2022-04-14T14:49:12+09:00",
+      "last_jst": "2022-04-17T14:44:12+09:00"
+    },
+    "dex_pool": {
+      "label": "dex_pool",
+      "senders": 3,
+      "transfers": 5,
+      "total_caw": "13612202088.51518482101986087",
+      "pct_of_lbp_net_purchase": 0.0029314498254886705,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2022-04-17T13:53:17+09:00"
+    },
+    "dex_router": {
+      "label": "dex_router",
+      "senders": 26,
+      "transfers": 35,
+      "total_caw": "16067147162381.00880334198471",
+      "pct_of_lbp_net_purchase": 3.460133447842476,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2022-04-17T14:20:54+09:00"
+    },
+    "lbp_internal": {
+      "label": "lbp_internal",
+      "senders": 4,
+      "transfers": 5,
+      "total_caw": "8700363517034.356528587004050",
+      "pct_of_lbp_net_purchase": 1.873662978836983,
+      "first_jst": "2022-04-14T15:00:27+09:00",
+      "last_jst": "2022-04-17T05:25:10+09:00"
+    },
+    "unknown": {
+      "label": "unknown",
+      "senders": 8,
+      "transfers": 10,
+      "total_caw": "13882390350009.17983237944956",
+      "pct_of_lbp_net_purchase": 2.989636100336435,
+      "first_jst": "2022-04-14T14:59:43+09:00",
+      "last_jst": "2022-04-17T14:42:58+09:00"
+    }
+  },
+  "top_unknown_recipients_during_lbp": [
+    {
+      "address": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "label": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6166111214446.856076377792575",
+      "pct_of_lbp_net_purchase": 1.3279001829384138,
+      "first_jst": "2022-04-15T19:02:55+09:00",
+      "last_jst": "2022-04-15T19:02:55+09:00"
+    },
+    {
+      "address": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "label": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3494825399253",
+      "pct_of_lbp_net_purchase": 0.752626594884112,
+      "first_jst": "2022-04-15T18:13:08+09:00",
+      "last_jst": "2022-04-15T18:13:08+09:00"
+    },
+    {
+      "address": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "label": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "2116741791378.092125466664391",
+      "pct_of_lbp_net_purchase": 0.4558500024162319,
+      "first_jst": "2022-04-17T04:34:27+09:00",
+      "last_jst": "2022-04-17T04:40:22+09:00"
+    },
+    {
+      "address": "0xbcd54cc8a9f6eeb1feb9cda8868e43e87766455f",
+      "label": "0xbcd54cc8a9f6eeb1feb9cda8868e43e87766455f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "1503361974327",
+      "pct_of_lbp_net_purchase": 0.32375586026639025,
+      "first_jst": "2022-04-15T20:48:49+09:00",
+      "last_jst": "2022-04-15T20:48:49+09:00"
+    },
+    {
+      "address": "0xdafe81723539dc88d472275960c549f3d7a66256",
+      "label": "0xdafe81723539dc88d472275960c549f3d7a66256",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "246327136307.8179668444556352",
+      "pct_of_lbp_net_purchase": 0.05304767267244142,
+      "first_jst": "2022-04-16T07:00:39+09:00",
+      "last_jst": "2022-04-16T07:00:39+09:00"
+    },
+    {
+      "address": "0x2057cfb9fd11837d61b294d514c5bd03e5e7189a",
+      "label": "0x2057cfb9fd11837d61b294d514c5bd03e5e7189a",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "149710021800.3422425053579238",
+      "pct_of_lbp_net_purchase": 0.03224073624728193,
+      "first_jst": "2022-04-14T14:59:43+09:00",
+      "last_jst": "2022-04-14T14:59:43+09:00"
+    },
+    {
+      "address": "0x7c3bce52336baf8e6248891a75285c6797d13bdd",
+      "label": "0x7c3bce52336baf8e6248891a75285c6797d13bdd",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "147500000000",
+      "pct_of_lbp_net_purchase": 0.03176479796934485,
+      "first_jst": "2022-04-17T14:42:58+09:00",
+      "last_jst": "2022-04-17T14:42:58+09:00"
+    },
+    {
+      "address": "0xaa85c1882ea6c44b3407a030595620179a4ae477",
+      "label": "0xaa85c1882ea6c44b3407a030595620179a4ae477",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "57812812493.07142118517903163",
+      "pct_of_lbp_net_purchase": 0.012450252941573084,
+      "first_jst": "2022-04-17T02:04:52+09:00",
+      "last_jst": "2022-04-17T02:04:52+09:00"
+    },
+    {
+      "address": "0x505cbeda9691c6ed3d2ea819dff14f3a63fb0d05",
+      "label": "0x505cbeda9691c6ed3d2ea819dff14f3a63fb0d05",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3",
+      "pct_of_lbp_net_purchase": 6.460636875120987e-13,
+      "first_jst": "2022-04-17T12:57:53+09:00",
+      "last_jst": "2022-04-17T12:57:53+09:00"
+    }
+  ],
+  "top_recipients_during_lbp": [
+    {
+      "address": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "class": "dex",
+      "label": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "senders": 147,
+      "transfers": 220,
+      "total_caw": "88816343303863.44331376765653",
+      "pct_of_lbp_net_purchase": 19.127004755411505,
+      "first_jst": "2022-04-14T14:49:12+09:00",
+      "last_jst": "2022-04-17T14:44:12+09:00"
+    },
+    {
+      "address": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "class": "dex_router",
+      "label": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "senders": 9,
+      "transfers": 13,
+      "total_caw": "10317540991625.88021538541154",
+      "pct_of_lbp_net_purchase": 2.221929526369017,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2022-04-17T14:20:54+09:00"
+    },
+    {
+      "address": "0xb2853058c4fd161aef194ec908958796050d4591",
+      "class": "lbp_internal",
+      "label": "0xb2853058c4fd161aef194ec908958796050d4591",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "8000000000000",
+      "pct_of_lbp_net_purchase": 1.7228365000322632,
+      "first_jst": "2022-04-16T17:41:17+09:00",
+      "last_jst": "2022-04-16T17:42:02+09:00"
+    },
+    {
+      "address": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "class": "unknown",
+      "label": "0xbe08c994935a5791f766dd1bb583f4a588235026",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "6166111214446.856076377792575",
+      "pct_of_lbp_net_purchase": 1.3279001829384138,
+      "first_jst": "2022-04-15T19:02:55+09:00",
+      "last_jst": "2022-04-15T19:02:55+09:00"
+    },
+    {
+      "address": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "class": "dex_router",
+      "label": "0x220bda5c8994804ac96ebe4df184d25e5c2196d4",
+      "senders": 16,
+      "transfers": 21,
+      "total_caw": "5746704821675.118275653294925",
+      "pct_of_lbp_net_purchase": 1.2375791027116616,
+      "first_jst": "2022-04-14T14:52:00+09:00",
+      "last_jst": "2022-04-17T12:50:35+09:00"
+    },
+    {
+      "address": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "class": "unknown",
+      "label": "0x94fc70b0320aec1b074bdb42294e3c3f71259327",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3494825399253",
+      "pct_of_lbp_net_purchase": 0.752626594884112,
+      "first_jst": "2022-04-15T18:13:08+09:00",
+      "last_jst": "2022-04-15T18:13:08+09:00"
+    },
+    {
+      "address": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "class": "unknown",
+      "label": "0x3b2d9f1aeae611085e768208ce43770e71314c1c",
+      "senders": 1,
+      "transfers": 2,
+      "total_caw": "2116741791378.092125466664391",
+      "pct_of_lbp_net_purchase": 0.4558500024162319,
+      "first_jst": "2022-04-17T04:34:27+09:00",
+      "last_jst": "2022-04-17T04:40:22+09:00"
+    },
+    {
+      "address": "0xbcd54cc8a9f6eeb1feb9cda8868e43e87766455f",
+      "class": "unknown",
+      "label": "0xbcd54cc8a9f6eeb1feb9cda8868e43e87766455f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "1503361974327",
+      "pct_of_lbp_net_purchase": 0.32375586026639025,
+      "first_jst": "2022-04-15T20:48:49+09:00",
+      "last_jst": "2022-04-15T20:48:49+09:00"
+    },
+    {
+      "address": "0x9bd980de3061d5162c6efff1cf49c5946a4d933f",
+      "class": "lbp_internal",
+      "label": "0x9bd980de3061d5162c6efff1cf49c5946a4d933f",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "332452757149.3838152911910103",
+      "pct_of_lbp_net_purchase": 0.07159521806916505,
+      "first_jst": "2022-04-17T05:25:10+09:00",
+      "last_jst": "2022-04-17T05:25:10+09:00"
+    },
+    {
+      "address": "0x843ac325e60c178af49b13c218c44cef446b8bdb",
+      "class": "lbp_internal",
+      "label": "0x843ac325e60c178af49b13c218c44cef446b8bdb",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "246383603953.6041930564391134",
+      "pct_of_lbp_net_purchase": 0.05305983323759535,
+      "first_jst": "2022-04-15T07:11:59+09:00",
+      "last_jst": "2022-04-15T07:11:59+09:00"
+    },
+    {
+      "address": "0xdafe81723539dc88d472275960c549f3d7a66256",
+      "class": "unknown",
+      "label": "0xdafe81723539dc88d472275960c549f3d7a66256",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "246327136307.8179668444556352",
+      "pct_of_lbp_net_purchase": 0.05304767267244142,
+      "first_jst": "2022-04-16T07:00:39+09:00",
+      "last_jst": "2022-04-16T07:00:39+09:00"
+    },
+    {
+      "address": "0x2057cfb9fd11837d61b294d514c5bd03e5e7189a",
+      "class": "unknown",
+      "label": "0x2057cfb9fd11837d61b294d514c5bd03e5e7189a",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "149710021800.3422425053579238",
+      "pct_of_lbp_net_purchase": 0.03224073624728193,
+      "first_jst": "2022-04-14T14:59:43+09:00",
+      "last_jst": "2022-04-14T14:59:43+09:00"
+    },
+    {
+      "address": "0x7c3bce52336baf8e6248891a75285c6797d13bdd",
+      "class": "unknown",
+      "label": "0x7c3bce52336baf8e6248891a75285c6797d13bdd",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "147500000000",
+      "pct_of_lbp_net_purchase": 0.03176479796934485,
+      "first_jst": "2022-04-17T14:42:58+09:00",
+      "last_jst": "2022-04-17T14:42:58+09:00"
+    },
+    {
+      "address": "0x6c2287e4ada266d24bee17ee807a94453d289193",
+      "class": "lbp_internal",
+      "label": "0x6c2287e4ada266d24bee17ee807a94453d289193",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "121527155931.3685202393739266",
+      "pct_of_lbp_net_purchase": 0.026171427497959254,
+      "first_jst": "2022-04-14T15:00:27+09:00",
+      "last_jst": "2022-04-14T15:00:27+09:00"
+    },
+    {
+      "address": "0xaa85c1882ea6c44b3407a030595620179a4ae477",
+      "class": "unknown",
+      "label": "0xaa85c1882ea6c44b3407a030595620179a4ae477",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "57812812493.07142118517903163",
+      "pct_of_lbp_net_purchase": 0.012450252941573084,
+      "first_jst": "2022-04-17T02:04:52+09:00",
+      "last_jst": "2022-04-17T02:04:52+09:00"
+    },
+    {
+      "address": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "class": "dex_pool",
+      "label": "0x48d20b3e529fb3dd7d91293f80638df582ab2daa",
+      "senders": 3,
+      "transfers": 5,
+      "total_caw": "13612202088.51518482101986087",
+      "pct_of_lbp_net_purchase": 0.0029314498254886705,
+      "first_jst": "2022-04-14T14:50:24+09:00",
+      "last_jst": "2022-04-17T13:53:17+09:00"
+    },
+    {
+      "address": "0x74de5d4fcbf63e00296fd95d33236b9794016631",
+      "class": "dex_router",
+      "label": "0x74de5d4fcbf63e00296fd95d33236b9794016631",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "2901349080.010312303278254957",
+      "pct_of_lbp_net_purchase": 0.0006248187617970992,
+      "first_jst": "2022-04-14T15:07:33+09:00",
+      "last_jst": "2022-04-14T15:07:33+09:00"
+    },
+    {
+      "address": "0x505cbeda9691c6ed3d2ea819dff14f3a63fb0d05",
+      "class": "unknown",
+      "label": "0x505cbeda9691c6ed3d2ea819dff14f3a63fb0d05",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "3",
+      "pct_of_lbp_net_purchase": 6.460636875120987e-13,
+      "first_jst": "2022-04-17T12:57:53+09:00",
+      "last_jst": "2022-04-17T12:57:53+09:00"
+    }
+  ],
+  "inflow_class_post_lbp": {
+    "dex": {
+      "label": "dex",
+      "senders": 1,
+      "transfers": 1,
+      "total_caw": "45546542798.62726388336142947",
+      "pct_of_lbp_net_purchase": 0.009808655797969586,
+      "first_jst": "2023-11-24T06:56:23+09:00",
+      "last_jst": "2023-11-24T06:56:23+09:00"
+    },
+    "dex_pool": {
+      "label": "dex_pool",
+      "senders": 9,
+      "transfers": 1750,
+      "total_caw": "226722937433810.2315490995100",
+      "pct_of_lbp_net_purchase": 48.82581900068743,
+      "first_jst": "2022-04-17T14:50:30+09:00",
+      "last_jst": "2024-04-21T11:49:35+09:00"
+    },
+    "dex_router": {
+      "label": "dex_router",
+      "senders": 7,
+      "transfers": 116,
+      "total_caw": "51762377695720.34098496551357",
+      "pct_of_lbp_net_purchase": 11.147264202830366,
+      "first_jst": "2022-04-17T14:51:27+09:00",
+      "last_jst": "2024-01-06T16:16:47+09:00"
+    },
+    "exchange_confirmed": {
+      "label": "exchange_confirmed",
+      "senders": 1,
+      "transfers": 8,
+      "total_caw": "2692487455168.11743",
+      "pct_of_lbp_net_purchase": 0.5798394579553269,
+      "first_jst": "2022-04-19T12:11:53+09:00",
+      "last_jst": "2022-11-03T03:22:35+09:00"
+    },
+    "lbp_internal": {
+      "label": "lbp_internal",
+      "senders": 4,
+      "transfers": 4,
+      "total_caw": "4599216312115.087829158847209",
+      "pct_of_lbp_net_purchase": 0.9904622167569564,
+      "first_jst": "2022-04-17T15:34:55+09:00",
+      "last_jst": "2022-04-22T10:19:45+09:00"
+    },
+    "unknown": {
+      "label": "unknown",
+      "senders": 27,
+      "transfers": 67,
+      "total_caw": "11814162829988.54884304557211",
+      "pct_of_lbp_net_purchase": 2.5442338676035914,
+      "first_jst": "2022-04-17T16:12:52+09:00",
+      "last_jst": "2025-07-16T10:28:23+09:00"
+    }
+  },
+  "net_flow_class_post_lbp": {
+    "dex": {
+      "net_out_caw": "29415360259.76237062306010935",
+      "gross_out_caw": "74961903058.38963450642153882",
+      "gross_in_caw": "45546542798.62726388336142947",
+      "net_pct_of_lbp_net_purchase": 0.006334732039639641
+    },
+    "dex_pool": {
+      "net_out_caw": "267833631101355.4075514546345",
+      "gross_out_caw": "494556568535165.6391005541446",
+      "gross_in_caw": "226722937433810.2315490995100",
+      "net_pct_of_lbp_net_purchase": 57.67919444969893
+    },
+    "dex_router": {
+      "net_out_caw": "25658467341180.63376835391887",
+      "gross_out_caw": "77420845036900.97475331943243",
+      "gross_in_caw": "51762377695720.34098496551357",
+      "net_pct_of_lbp_net_purchase": 5.525668008783972
+    },
+    "exchange_confirmed": {
+      "net_out_caw": "-2692487455168.11743",
+      "gross_out_caw": "0",
+      "gross_in_caw": "2692487455168.11743",
+      "net_pct_of_lbp_net_purchase": -0.5798394579553269
+    },
+    "lbp_internal": {
+      "net_out_caw": "4E-16",
+      "gross_out_caw": "4599216312115.087829158847209",
+      "gross_in_caw": "4599216312115.087829158847209",
+      "net_pct_of_lbp_net_purchase": 8.614182500161317e-29
+    },
+    "unknown": {
+      "net_out_caw": "139087161757908.4842345706426",
+      "gross_out_caw": "150901324587897.0330776162147",
+      "gross_in_caw": "11814162829988.54884304557211",
+      "net_pct_of_lbp_net_purchase": 29.95305487030204
+    }
+  },
+  "net_flow_class_all": {
+    "dex": {
+      "net_out_caw": "-443571961495681.5759478148414",
+      "gross_out_caw": "88891305206921.83294827407807",
+      "gross_in_caw": "532463266702603.4088960889196",
+      "net_pct_of_lbp_net_purchase": -95.52524570695823
+    },
+    "dex_pool": {
+      "net_out_caw": "267819993587353.7697331600940",
+      "gross_out_caw": "494570180737254.1542853751645",
+      "gross_in_caw": "226750187149900.3845522150702",
+      "net_pct_of_lbp_net_purchase": 57.67625754883747
+    },
+    "dex_router": {
+      "net_out_caw": "7848412604217.881076707154684",
+      "gross_out_caw": "93487992199281.98355666141713",
+      "gross_in_caw": "85639579595064.10247995426243",
+      "net_pct_of_lbp_net_purchase": 1.6901914627324794
+    },
+    "exchange_confirmed": {
+      "net_out_caw": "-2692487455168.11743",
+      "gross_out_caw": "0",
+      "gross_in_caw": "2692487455168.11743",
+      "net_pct_of_lbp_net_purchase": -0.5798394579553269
+    },
+    "lbp_internal": {
+      "net_out_caw": "1.4E-15",
+      "gross_out_caw": "13299579829149.44435774585126",
+      "gross_in_caw": "13299579829149.44435774585126",
+      "net_pct_of_lbp_net_purchase": 3.014963875056461e-28
+    },
+    "unknown": {
+      "net_out_caw": "152873001877450.4961700532228",
+      "gross_out_caw": "164783714937906.2129099956643",
+      "gross_in_caw": "11910713060455.71673994244153",
+      "net_pct_of_lbp_net_purchase": 32.92189843799655
+    }
+  },
+  "reconciliation_buyers539": {
+    "total_in_caw": "872755813792341.1744559465452",
+    "total_out_caw": "855032772910513.6280580521756",
+    "in_minus_out_caw": "17723040881827.5463978943696",
+    "current_balance_csv_caw": "17723040881827.54639789437168",
+    "current_balance_block": 26675784
+  },
+  "one_hop": {
+    "intermediaries": 9,
+    "lbp_senders_involved": 8,
+    "from_lbp_caw_total": "13696444608080.50316888839714",
+    "to_exchange_confirmed_caw_total": "24652143632598.01617088839715",
+    "top": [
+      {
+        "intermediary": "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 3,
+        "from_lbp_caw": "8000776569839.222915771454717",
+        "first_from_lbp_jst": "2022-11-25T18:42:23+09:00",
+        "to_exchange_confirmed_transfers": 12,
+        "to_exchange_confirmed_caw": "13956475594356.73591777145472",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-09-15T00:16:35+09:00",
+        "last_to_exchange_jst": "2022-12-04T07:45:23+09:00"
+      },
+      {
+        "intermediary": "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 1,
+        "from_lbp_caw": "2037713802676.977462540491175",
+        "first_from_lbp_jst": "2024-02-16T03:14:59+09:00",
+        "to_exchange_confirmed_transfers": 3,
+        "to_exchange_confirmed_caw": "7037713802676.977462540491175",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-12-27T22:50:35+09:00",
+        "last_to_exchange_jst": "2024-02-16T03:18:11+09:00"
+      },
+      {
+        "intermediary": "0x327304fd15d1c96af09d41444c64da7a05ed87c7",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 2,
+        "from_lbp_caw": "1519184000000",
+        "first_from_lbp_jst": "2022-04-19T08:36:47+09:00",
+        "to_exchange_confirmed_transfers": 2,
+        "to_exchange_confirmed_caw": "1519184000000",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-04-19T12:07:34+09:00",
+        "last_to_exchange_jst": "2022-04-19T13:01:58+09:00"
+      },
+      {
+        "intermediary": "0x82ac2d38e6198f35ebf0954f6d737917c4c0edba",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 1,
+        "from_lbp_caw": "600000000000",
+        "first_from_lbp_jst": "2022-05-01T12:51:12+09:00",
+        "to_exchange_confirmed_transfers": 1,
+        "to_exchange_confirmed_caw": "600000000000",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-05-01T14:03:27+09:00",
+        "last_to_exchange_jst": "2022-05-01T14:03:27+09:00"
+      },
+      {
+        "intermediary": "0xf2d2da637bdfca681e9194ecae32eb82001ce5b7",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 2,
+        "from_lbp_caw": "579925606425.6150399514275761",
+        "first_from_lbp_jst": "2022-04-19T09:59:09+09:00",
+        "to_exchange_confirmed_transfers": 2,
+        "to_exchange_confirmed_caw": "579925606425.6150399514275761",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-04-19T12:08:38+09:00",
+        "last_to_exchange_jst": "2022-04-19T15:03:14+09:00"
+      },
+      {
+        "intermediary": "0xbe6e0157231e6b94965fb9655d6b88ef59c5248e",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 1,
+        "from_lbp_caw": "500000000000",
+        "first_from_lbp_jst": "2022-10-27T18:30:23+09:00",
+        "to_exchange_confirmed_transfers": 1,
+        "to_exchange_confirmed_caw": "500000000000",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-10-27T18:35:35+09:00",
+        "last_to_exchange_jst": "2022-10-27T18:35:35+09:00"
+      },
+      {
+        "intermediary": "0x2933259fee8a5adf165e5c7a1e6de94b8b45657a",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 2,
+        "from_lbp_caw": "399497135122.0810936198965059",
+        "first_from_lbp_jst": "2022-04-19T11:33:00+09:00",
+        "to_exchange_confirmed_transfers": 2,
+        "to_exchange_confirmed_caw": "399497135122.0810936198965059",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-04-19T12:03:34+09:00",
+        "last_to_exchange_jst": "2022-10-31T00:24:35+09:00"
+      },
+      {
+        "intermediary": "0xf9c7401b5a2d2f001521fa856f96e1009869a9cf",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 2,
+        "from_lbp_caw": "41853065369.38826594436009114",
+        "first_from_lbp_jst": "2022-04-19T10:58:46+09:00",
+        "to_exchange_confirmed_transfers": 1,
+        "to_exchange_confirmed_caw": "41853065369.38826594436009114",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "MEXC"
+        ],
+        "first_to_exchange_jst": "2022-04-19T12:07:34+09:00",
+        "last_to_exchange_jst": "2022-04-19T12:07:34+09:00"
+      },
+      {
+        "intermediary": "0x0b49f9a84cc73be5a7feb993418458cdac206bf2",
+        "from_lbp_senders": 1,
+        "from_lbp_transfers": 1,
+        "from_lbp_caw": "17494428647.21839106076707148",
+        "first_from_lbp_jst": "2022-04-19T20:09:12+09:00",
+        "to_exchange_confirmed_transfers": 1,
+        "to_exchange_confirmed_caw": "17494428647.21839106076707148",
+        "to_exchange_estimated_transfers": 0,
+        "to_exchange_estimated_caw": "0",
+        "exchanges": [
+          "Bitrue"
+        ],
+        "first_to_exchange_jst": "2022-04-19T21:01:45+09:00",
+        "last_to_exchange_jst": "2022-04-19T21:01:45+09:00"
+      }
+    ]
+  },
+  "exchange_inflow_total_confirmed": {
+    "all": {
+      "label": "confirmed",
+      "senders": 8750,
+      "transfers": 31262,
+      "total_caw": "2291093680157554.906804821863",
+      "pct_of_lbp_net_purchase": 493.39747714608495,
+      "first_jst": "2022-04-18T19:11:25+09:00",
+      "last_jst": "2026-12-20T23:12:11+09:00"
+    },
+    "by_exchange": {
+      "Bitrue": {
+        "label": "Bitrue",
+        "senders": 253,
+        "transfers": 1028,
+        "total_caw": "21114493889224.38329824732165",
+        "pct_of_lbp_net_purchase": 4.547102594007994,
+        "first_jst": "2022-04-19T19:32:45+09:00",
+        "last_jst": "2025-11-17T02:14:59+09:00"
+      },
+      "Gate": {
+        "label": "Gate",
+        "senders": 3,
+        "transfers": 3,
+        "total_caw": "62906309195.50314448374585835",
+        "pct_of_lbp_net_purchase": 0.013547160695541002,
+        "first_jst": "2024-08-11T06:55:35+09:00",
+        "last_jst": "2024-08-11T06:55:35+09:00"
+      },
+      "KuCoin": {
+        "label": "KuCoin",
+        "senders": 1,
+        "transfers": 1,
+        "total_caw": "5297231",
+        "pct_of_lbp_net_purchase": 1.1407828644878008e-06,
+        "first_jst": "2023-05-13T11:02:11+09:00",
+        "last_jst": "2023-05-13T11:02:11+09:00"
+      },
+      "LBank": {
+        "label": "LBank",
+        "senders": 777,
+        "transfers": 1493,
+        "total_caw": "49676731039285.49054054669174",
+        "pct_of_lbp_net_purchase": 10.698110679595839,
+        "first_jst": "2022-04-18T19:11:25+09:00",
+        "last_jst": "2026-11-10T19:53:23+09:00"
+      },
+      "MEXC": {
+        "label": "MEXC",
+        "senders": 7265,
+        "transfers": 27810,
+        "total_caw": "2204613304903601.881873089135",
+        "pct_of_lbp_net_purchase": 474.7735337680853,
+        "first_jst": "2022-04-19T12:03:34+09:00",
+        "last_jst": "2026-12-20T23:12:11+09:00"
+      },
+      "Poloniex": {
+        "label": "Poloniex",
+        "senders": 125,
+        "transfers": 314,
+        "total_caw": "5712637739256.513680640805741",
+        "pct_of_lbp_net_purchase": 1.230242601081614,
+        "first_jst": "2022-04-24T11:50:56+09:00",
+        "last_jst": "2024-04-29T00:20:23+09:00"
+      },
+      "XT": {
+        "label": "XT",
+        "senders": 327,
+        "transfers": 613,
+        "total_caw": "9913600979760.134267814169840",
+        "pct_of_lbp_net_purchase": 2.1349392018357958,
+        "first_jst": "2023-07-14T16:35:59+09:00",
+        "last_jst": "2025-10-01T04:27:59+09:00"
+      }
+    }
+  },
+  "exchange_inflow_total_estimated": {
+    "all": {
+      "label": "estimated",
+      "senders": 190,
+      "transfers": 417,
+      "total_caw": "34966705277083.73741773704137",
+      "pct_of_lbp_net_purchase": 7.530239517153827,
+      "first_jst": "2023-09-25T14:14:23+09:00",
+      "last_jst": "2026-12-18T18:27:59+09:00"
+    },
+    "by_exchange": {
+      "HTX": {
+        "label": "HTX",
+        "senders": 2,
+        "transfers": 2,
+        "total_caw": "17968867041716.55704156063689",
+        "pct_of_lbp_net_purchase": 3.869677500462005,
+        "first_jst": "2023-09-25T14:14:23+09:00",
+        "last_jst": "2026-06-04T20:26:59+09:00"
+      },
+      "Poloniex": {
+        "label": "Poloniex",
+        "senders": 5,
+        "transfers": 5,
+        "total_caw": "7548436953",
+        "pct_of_lbp_net_purchase": 0.0016255903376025903,
+        "first_jst": "2024-04-29T00:18:11+09:00",
+        "last_jst": "2024-04-29T00:21:11+09:00"
+      },
+      "XT": {
+        "label": "XT",
+        "senders": 183,
+        "transfers": 410,
+        "total_caw": "16990289798414.18037617640460",
+        "pct_of_lbp_net_purchase": 3.6589364263542192,
+        "first_jst": "2024-07-08T19:10:11+09:00",
+        "last_jst": "2026-12-18T18:27:59+09:00"
+      }
+    }
+  }
+}

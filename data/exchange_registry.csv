@@ -1,0 +1,49 @@
+exchange,label,address,tier,label_source
+MEXC,MEXC 1,0x75e89d5979E4f6Fba9F97c104c2F0AFB3F1dcB88,confirmed,Etherscan label (search result 2026-12-21)
+MEXC,MEXC 3,0x3CC936b795A188F0e246cBB2D74C5Bd190aeCF18,confirmed,Etherscan label; existing holders_top100.csv rank1
+MEXC,MEXC 16,0x9642b23Ed1E01Df1092B92641051881a322F5D4E,confirmed,Etherscan label MEXC 16; existing holders rank4
+XT,XT.com Hot Wallet,0xeFDA0cB780A8564903285ED25df3CC024f3b2982,confirmed,Etherscan token-holder label
+XT,XT.com 3,0x104703893f56243c0e56441a99eb3F32E1ed6AD2,confirmed,Etherscan label XT.com 3
+XT,XT.com 12,0x3Fcad6c6fB6BFfBb3585F2A401fbC87A6719D28d,confirmed,Etherscan label XT.com 12 (hildobby compilation note)
+XT,XT.com Hot Wallet (Arkham),0xDB3DED7731C781224EC292E2163d9554c094fD7c,estimated,Arkham attribution; existing holders rank31
+LBank,LBank Hot Wallet 3,0x120051a72966950B8ce12eB5496B5D1eEEC1541B,confirmed,Etherscan label; existing holders rank5
+LBank,LBank Hot Wallet 6,0xa690621b1D2F8cc06dE2De11e4cf69935F82655A,confirmed,Etherscan label (hildobby compilation note)
+LBank,LBank Hot Wallet 7,0xfa9f7a1cBfBCB688729c522b4F0905CcF4d26D25,confirmed,Etherscan label (hildobby compilation note)
+LBank,LBank Hot Wallet 8,0xe0F0aA98b4A4d305Ac4A04D830C96A158BdA9cd8,confirmed,Etherscan label (hildobby compilation note)
+Gate,Gate Deposit collector,0x0D0707963952f2fBA59dD06f2b425ace40b492Fe,confirmed,Etherscan Gate Deposit label
+Gate,Gate.io 3,0x1c4b70a3968436b9a0a9cf5205c787eb81bb558c,confirmed,Etherscan label Gate.io 3 via exchange wallet list
+KuCoin,KuCoin Hot Wallet 2,0x53f78A071d04224B8e254E243fFfc6D9f2f3Fa23,confirmed,Etherscan token-holder label
+KuCoin,KuCoin 6,0xD6216fC19DB775Df9774a6E33526131dA7D19a2c,confirmed,Etherscan label KuCoin 6
+KuCoin,KuCoin 7,0xe59cd29be3be4461d79c0881d238cbe87d64595a,confirmed,Dune query listing KuCoin 7 (Etherscan-derived labels)
+KuCoin,KuCoin 9,0xf16E9B0D03470827A95CDfd0Cb8a8A3b46969B91,confirmed,Etherscan label KuCoin 9
+KuCoin,KuCoin 10,0xcaD621da75a66c7A8f4FF86D30A2bF981Bfc8FdD,confirmed,Dune query listing KuCoin 10 (Etherscan-derived labels)
+KuCoin,KuCoin hot (Arkham),0x635308e731A878741bfeC299e67f5fD28c7553D9,estimated,Arkham attribution
+KuCoin,KuCoin hot (Arkham),0x45300136662dD4e58fc0DF61E6290DFfD992B785,estimated,Arkham attribution
+KuCoin,KuCoin hot (Arkham),0x2B5634C42055806a59e9107ed44d43c426e58258,estimated,Arkham attribution
+KuCoin,KuCoin hot (Arkham),0x738cF6903E6c4e699D1C2dd9AB8b67fcDb3121eA,estimated,Arkham attribution
+KuCoin,KuCoin hot (Arkham),0x4ad64983349C49dEfE8d7A4686202d24b25D0CE8,estimated,Arkham attribution
+KuCoin,KuCoin hot (Arkham),0xa1D8d972560C2f8144AF871Db508F0B0B10a3fBf,estimated,Arkham attribution
+HTX,HTX wallet (own list),0xdaa4393013f359fd63a133a3b893d311aba4e471,estimated,Stablecoin Scanner citing HTX own list
+HTX,HTX candidate,0x9be5b8a7314552fa47feb1355cd5b4adc7bb7516,estimated,third-party scanner attribution (unverified as CAW hot wallet)
+HTX,HTX candidate,0xb9f775179bcc7fcf4534700a48f09c590e390ead,estimated,third-party scanner attribution (unverified as CAW hot wallet)
+Bitget,Bitget Hot Wallet 1,0xe6a421f24d330967a3Af2F4cDB5c34067E7e4d75,confirmed,Etherscan label
+Bitget,Bitget Hot Wallet 2,0xE2B406EC9227143A8830229eEb3Eb6E24b5c60Be,confirmed,Etherscan token-holder label
+Bitget,Bitget Hot Wallet 3,0xf646d9b7d20babe204a89235774248ba18086dae,confirmed,Etherscan token-holder label
+Bitget,Bitget 3,0x97b9D2102A9a65A26E1EE82D59e42d1B73B68689,confirmed,Etherscan label Bitget 3 (multichain)
+Bitget,Bitget 4,0x0639556F03714A74a5fEEaF5736a4A64fF70D206,confirmed,Etherscan label Bitget 4
+Bitget,Bitget 5,0x5bdf85216ec1e38D6458C870992A69e38e03F7Ef,confirmed,Etherscan label Bitget 5 (multichain)
+Bitget,Bitget 6,0x1AB4973a48dc892Cd9971ECE8e01DcC7688f8F23,confirmed,Etherscan label Bitget 6 (multichain)
+Poloniex,Poloniex 4,0xA910f92ACdAf488fa6eF02174fb86208Ad7722ba,confirmed,Etherscan label Poloniex 4
+Poloniex,Poloniex hot (Arkham),0x4068626796a4Ffb573452d5297db134371a33a1c,estimated,Arkham attribution
+Poloniex,Poloniex hot (Arkham),0x32Be343B94f860124dC4fEe278FDCBD38C102D88,estimated,Arkham attribution
+Poloniex,Poloniex hot (Arkham),0x209c4784AB1E8183Cf58cA33cb740efbF3FC18EF,estimated,Arkham attribution
+Poloniex,Poloniex hot (Arkham),0x8fca4ade3a517133ff23ca55cdaea29c78c990b8,estimated,Arkham attribution
+Ourbit,Ourbit hot (community tag),0xbbc2b5522be6330f1d3e2c773e30bb21a0580db7,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0xc1c25e987041029a3e7a6528bc47fcbf19871a38,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0x155f4de193d18eace1ab95faf162e275110be532,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0x6236873d7792bce40a5f36637c36d3d3aeaf634d,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0xeec70d4411b2bbb469172d3eb811fdd956052b42,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0x217cf02684d62cd380039ed643f116d8cd29a019,estimated,Stablecoin Scanner community tag
+Ourbit,Ourbit hot (community tag),0xfacfac3d10a3fc52f37e9ca8c58e657107ef5c00,estimated,Stablecoin Scanner community tag
+Crypto.com,Crypto.com Hot Wallet,0xCFFAd3200574698b78f32232aa9D63eABD290703,confirmed,Etherscan/Arkham label via holder lists
+Bitrue,Bitrue,0x6cc8dCbCA746a6E4Fdefb98E1d0DF903b107fd21,confirmed,Etherscan label Bitrue; existing holders rank26

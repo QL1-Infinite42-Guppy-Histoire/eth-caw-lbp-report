@@ -1,0 +1,737 @@
+{
+ "0x41caa865ddaf0f70e26317a1b4d917013c5c492c": {
+  "received_caw": 11619599058812.62,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xb633be36db7e2c27c78c7b9c59b3ac22fdf4452b": {
+  "received_caw": 9802951473731.742,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 171
+ },
+ "0x7303d5e0bec9e1f3dfb53fbba40b703b80008845": {
+  "received_caw": 8000776569839.223,
+  "transfers": 3,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xebe76cd1647c9f585a635d7eb4794645e3521c2b": {
+  "received_caw": 7400000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 7400000000000.0,
+  "code_bytes": 0
+ },
+ "0x8a412f3120bd5173b76acc2d595f0bba3c80a9df": {
+  "received_caw": 6808474481544.919,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xf89861d1b26c1b72582ba88b4a8222898c0e3a4a": {
+  "received_caw": 6249691824975.159,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x40ecac52dde50014de891bd09811e5579c18f9ca": {
+  "received_caw": 6069704272292.526,
+  "transfers": 3,
+  "lbp_senders": 2,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x5a2a3f8c7e1efb7f6054716cbba294fbc54b8587": {
+  "received_caw": 5999999999999.999,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xc19b19452ba2651321747014adb5b43b9b0170fe": {
+  "received_caw": 5114679639729.767,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 5114679639729.767,
+  "code_bytes": 0
+ },
+ "0xc2fe34ed41185191d77091fd84e75e0b3c73d8a1": {
+  "received_caw": 5000000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x5f42baa05a54fd3df3a72dce0e427320b8cd6308": {
+  "received_caw": 4925017976674.088,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 5790502665902.77,
+  "code_bytes": 0
+ },
+ "0x150978d44df0279405e973338af271e6bca32071": {
+  "received_caw": 4255406341062.061,
+  "transfers": 2,
+  "lbp_senders": 2,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x736eeb64cbae5b906a0b60cdb8ea89364c717867": {
+  "received_caw": 4089591320169.462,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 9.83427961e-10,
+  "code_bytes": 0
+ },
+ "0x6c7e47615a8932437285d93020a1421d7503293d": {
+  "received_caw": 4059085629517.31,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x781e0430e9df3c205b423ce63afa288ddfdf31f1": {
+  "received_caw": 4000000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xa295a5197df4faa270693a9aa22e64451f86570d": {
+  "received_caw": 4000000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 4000000000000.0,
+  "code_bytes": 0
+ },
+ "0x69aabc1611fb2993e16202164ccc9e74efddb5b4": {
+  "received_caw": 3953131961515.7637,
+  "transfers": 3,
+  "lbp_senders": 3,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xa356867fdcea8e71aeaf87805808803806231fdc": {
+  "received_caw": 3388463634819.9316,
+  "transfers": 12,
+  "lbp_senders": 3,
+  "balance_caw": 0.0,
+  "code_bytes": 24144
+ },
+ "0x51f1c44865113870dc6badcfca25fcaad6eef1b5": {
+  "received_caw": 2999999999999.9995,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x981ed8a115cf952c6db7a789c577faf477ffb9a1": {
+  "received_caw": 2743099622312.0596,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2ba3b9ff42cb849e9d35bb1f277f6c82583332bc": {
+  "received_caw": 2646361531013.963,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.9999711907077824,
+  "code_bytes": 0
+ },
+ "0x934aa65a9199624349b7df38f307cf5ec17cfaae": {
+  "received_caw": 2641898540858.832,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x533c079dc5057a7e4ddd4c1c522a858e0aedd63f": {
+  "received_caw": 2619483095697.0894,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x80393175383e928ca18872c18cf00e729bd7e4aa": {
+  "received_caw": 2338935569454.7744,
+  "transfers": 8,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xa54b2d11b2c0d95f6cd36fecc65da62986146b3e": {
+  "received_caw": 2300000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x324fb75405bcf380edc53cbe8bc94c5895443e2b": {
+  "received_caw": 2085368708490.0771,
+  "transfers": 3,
+  "lbp_senders": 1,
+  "balance_caw": 399999999999.99994,
+  "code_bytes": 0
+ },
+ "0x63a454f0627ce7a9ddefec7991e7130f69f09ffc": {
+  "received_caw": 2037713802676.9775,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x54ce7837e506e0f29de11a3b7eecab3fd99f2a20": {
+  "received_caw": 2000000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x689209519e78947d52b862748e059fad1238d689": {
+  "received_caw": 1960930775001.9712,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 6934
+ },
+ "0x327304fd15d1c96af09d41444c64da7a05ed87c7": {
+  "received_caw": 1519183999999.9998,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2057cfb9fd11837d61b294d514c5bd03e5e7189a": {
+  "received_caw": 1278887506104.963,
+  "transfers": 4,
+  "lbp_senders": 3,
+  "balance_caw": 0.0,
+  "code_bytes": 21826
+ },
+ "0xdafe81723539dc88d472275960c549f3d7a66256": {
+  "received_caw": 1144566890875.8745,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xa81bd16aa6f6b25e66965a2f842e9c806c0aa11f": {
+  "received_caw": 1100000000000.0,
+  "transfers": 3,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 12665
+ },
+ "0xf896ab42abb07276f9497d94f99c185ecb45c231": {
+  "received_caw": 1099999999999.9998,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 6.25832686796e-07,
+  "code_bytes": 0
+ },
+ "0x5ae3d732a3a5b959d6c56a05af151c127e06d97c": {
+  "received_caw": 1000000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x615b83352bfd96d9b82ae15fd283bdb171ff7639": {
+  "received_caw": 1000000000000.0,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x07ce6f0b168dc41df4289807838c72ad6aaad37f": {
+  "received_caw": 955409193240.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xe84a5a8fa61e75b3a7f26de3bd6f296279daa306": {
+  "received_caw": 881896707915.7596,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 171
+ },
+ "0x9de1db6308257fc1e9c07e6fc4906d4f9ece89c4": {
+  "received_caw": 784928723854.2557,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x505cbeda9691c6ed3d2ea819dff14f3a63fb0d05": {
+  "received_caw": 621374015725.2365,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x82ac2d38e6198f35ebf0954f6d737917c4c0edba": {
+  "received_caw": 600000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x1d6cf6cfbe0e95eedbdefba61a1db63a30573089": {
+  "received_caw": 600000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 551449624685.0,
+  "code_bytes": 0
+ },
+ "0x8d11daea43165e15e6511eb8c6e1a8f36353fbf8": {
+  "received_caw": 587052913352.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 6391
+ },
+ "0xf2d2da637bdfca681e9194ecae32eb82001ce5b7": {
+  "received_caw": 579925606425.615,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x64b709bc55ed62907ed10cbbc94f3be16808f037": {
+  "received_caw": 501547875198.6395,
+  "transfers": 3,
+  "lbp_senders": 2,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xbe6e0157231e6b94965fb9655d6b88ef59c5248e": {
+  "received_caw": 500000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xd557b4651ae31c00ac507584c2de65d33e7105ae": {
+  "received_caw": 417225545636.48944,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2094ced6d4f96c4a133d00ef92b11ea435d01894": {
+  "received_caw": 408054962207.36395,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2933259fee8a5adf165e5c7a1e6de94b8b45657a": {
+  "received_caw": 399497135122.08105,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xd426be0576f6d8e1c805dcd3db3e4c1d8147406b": {
+  "received_caw": 336867720605.0268,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 9818
+ },
+ "0x65f3cd0323f8286ee15f887ce18c3f2042477053": {
+  "received_caw": 306900830244.5483,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 306900830244.5483,
+  "code_bytes": 0
+ },
+ "0x9098cea37117e29c792340169800290784ad8fc1": {
+  "received_caw": 300000000000.0,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xe0d58422762e4f108ce7da0bac23ed4d3b18674b": {
+  "received_caw": 299033345984.25,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x77865b925f96fc49837cfe27ec04cd5a691e61ef": {
+  "received_caw": 287138866490.5523,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x4400f4330e1887014663e3ae3206db487d1d21e9": {
+  "received_caw": 236015313890.22055,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xd836a2851b8174b44c4b292941f95576a0377ea5": {
+  "received_caw": 211353601305.91766,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2a7597cdb16a70987172229727d98cd88275c5ce": {
+  "received_caw": 209670739259.12177,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xd12bcdfb9a39be79da3bdf02557efdcd5ca59e77": {
+  "received_caw": 192934932221.89417,
+  "transfers": 2,
+  "lbp_senders": 2,
+  "balance_caw": 0.0,
+  "code_bytes": 19007
+ },
+ "0x85865a795f4b9b7c54c1c379802cfce82467acae": {
+  "received_caw": 184334100116.17148,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x0acbd5c649454eb337735635c515982345478be4": {
+  "received_caw": 165312243804.90268,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x2ed61e49818a1e6737fd400d2114ab8454c1e592": {
+  "received_caw": 116767348515.04123,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 2.403181554757849,
+  "code_bytes": 5858
+ },
+ "0xf0607e43f7fb2c888324deab09e34e4abfee6483": {
+  "received_caw": 112998739945.8865,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x74fe8fc1f2199b6ea35ce3fb302f469473342fc5": {
+  "received_caw": 110968584277.15045,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x27239549dd40e1d60f5b80b0c4196923745b1fd2": {
+  "received_caw": 98407590831.559,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 21416
+ },
+ "0x5ff41393473998c3faa74a4dbb2a206f6de5c2bb": {
+  "received_caw": 87678038550.59514,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x1185b4ec33d0dd22a4e6607d00a3e86f07f8b8fa": {
+  "received_caw": 49107135562.00001,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xb54592189dd4bcd9392b61d8b751f5e4b2bdcdd5": {
+  "received_caw": 47460937066.357056,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xa401598adba30ee2bcc0b935f5ca860c8fce2fbf": {
+  "received_caw": 47454538125.37883,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xf9c7401b5a2d2f001521fa856f96e1009869a9cf": {
+  "received_caw": 41853065369.38827,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x391f860a7df26937e6d3b85cfde95dec471eaf9b": {
+  "received_caw": 40000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xcea4e8cfce12c0e73f6e773cd3424e644003dc03": {
+  "received_caw": 36288277726.3131,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x3dc248dd932e84d1314e2ee6a8f89f888d04a8af": {
+  "received_caw": 33000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xdd5e5d76f0d9bdb04b4de6a9b57875556c18d04e": {
+  "received_caw": 32000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xf843561f5aaeba79d2cbc729e57ac59f2ffecb6d": {
+  "received_caw": 30205299999.999996,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 21730033231.24199,
+  "code_bytes": 0
+ },
+ "0x56b56925f465c741d5f25540830542389b6125e0": {
+  "received_caw": 20000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x473d9c4f41a83a2f52aaea7e8718e1b1cb3d64aa": {
+  "received_caw": 20000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x0b49f9a84cc73be5a7feb993418458cdac206bf2": {
+  "received_caw": 17494428647.218388,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x26f9025bde3c8722b900f3684bef38cbc68bd225": {
+  "received_caw": 16000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 8649
+ },
+ "0x222935d2695432fa1cb293431465e032023a87ea": {
+  "received_caw": 15416999999.999998,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xb196bfa8ceda1df24685c469d4bd5a0e47259ddd": {
+  "received_caw": 15326715794.584156,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 15326715794.584156,
+  "code_bytes": 0
+ },
+ "0x684219e83ef9f0e1ffd33f7721af8f8939f2b901": {
+  "received_caw": 13880513047.23609,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x833cec97ab39a106437b22990a2922ba1ff10d75": {
+  "received_caw": 10000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x20e747ddd890c0c7ac69d175fcd85f7428d5ef55": {
+  "received_caw": 10000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x25d28685e149e105cfffb1dc39b22aa2185ab361": {
+  "received_caw": 10000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x4fcefe1ac1ae44050e3112f98b4472a5b2996e2a": {
+  "received_caw": 7300000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x0dfcafe8efe7d5897a4edd3e7a7d0dbbefed62bd": {
+  "received_caw": 6757728940.5406685,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 4390441746.27217,
+  "code_bytes": 0
+ },
+ "0xef4c153873eb4164e8f281f0db5978d378cf4a8f": {
+  "received_caw": 5352113081.654568,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x00be2f1a95ce9f667b6404574607652ddd8e52fa": {
+  "received_caw": 5337864581.140284,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 325494822.84601736,
+  "code_bytes": 0
+ },
+ "0x0dd72c1682776bb8dd4fd4b60167ade94b1096fb": {
+  "received_caw": 5000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x0e3eb2eab0e524b69c79e24910f4318db46baa9c": {
+  "received_caw": 4873236641.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 2304
+ },
+ "0x4aabf9c125d139b0b8db8f805a2d71aea184a51b": {
+  "received_caw": 4745357094.448141,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xe37e799d5077682fa0a244d46e5649f71457bd09": {
+  "received_caw": 4118413099.172635,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 1e-18,
+  "code_bytes": 19638
+ },
+ "0x5cb62bc3cbdbf7a5571d6a8788a11dfc77f6cafd": {
+  "received_caw": 2050188617.3527966,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xce75cf9d3c24883a8ccdcddf90eb14504247df35": {
+  "received_caw": 1000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x776deaed687431fafa43f97b5fda3d3b58146c9d": {
+  "received_caw": 1000000000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 1000000000.0,
+  "code_bytes": 0
+ },
+ "0x8f0a7ed71070da6141bf1b27c72f3e019dfd0d2b": {
+  "received_caw": 900000000.0,
+  "transfers": 2,
+  "lbp_senders": 1,
+  "balance_caw": 931841965.3482925,
+  "code_bytes": 0
+ },
+ "0xdab9dad3a0e1f44296f093ea219a4d4292d64e04": {
+  "received_caw": 761918388.214408,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x5a985baba8d8b538e2894555020041e4811d5713": {
+  "received_caw": 138424116.1613418,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 23
+ },
+ "0xfc4eaa4ac84d00f1c5854113581f881b42b4a745": {
+  "received_caw": 133335717.93752141,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0x84672cc56b6dad30cfa5f9751d9ccae6c39e29cd": {
+  "received_caw": 57143879.11608061,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xe993414f236ae487d3342c2b8ed00f3eea590354": {
+  "received_caw": 12036879.666203633,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 191997477.60572413,
+  "code_bytes": 0
+ },
+ "0x2be41b8443e80fd28045aaa13bdf834a19ce75cf": {
+  "received_caw": 10000.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ },
+ "0xcd6b980029e6e6e0733ac8ec3e02be9410d09799": {
+  "received_caw": 3630.7197259367294,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 3881835307.659361,
+  "code_bytes": 0
+ },
+ "0x0000b81c6c9ac666804e00d638391691b9900000": {
+  "received_caw": 1.9999999999999998e-18,
+  "transfers": 2,
+  "lbp_senders": 2,
+  "balance_caw": 0.0,
+  "code_bytes": 23
+ },
+ "0xebe7b667c190d4eb2f5cd9c939f7e43845521c2b": {
+  "received_caw": 0.0,
+  "transfers": 1,
+  "lbp_senders": 1,
+  "balance_caw": 0.0,
+  "code_bytes": 0
+ }
+}

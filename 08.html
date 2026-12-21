@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8. LBP組は取引所へ送ったか（流出先分類）｜ETH CAW 深掘りレポート</title>
+<meta name="description" content="Ethereum CAW（A Hunters Dream）のBalancer LBP参加者539アドレスを全量特定したオンチェーン調査レポート。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#f0b90b;--red:#f85149;--grn:#3fb950;--blu:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.65rem;line-height:1.4;margin:.4em 0}h2{font-size:1.3rem;border-bottom:2px solid var(--acc);padding-bottom:6px;margin-top:2.2em}h3{font-size:1.05rem;margin-top:1.6em;color:var(--acc)}
+a{color:var(--blu)}code{font-family:ui-monospace,monospace;font-size:.82em;word-break:break-all;background:#21262d;padding:1px 5px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.verdict{border:2px solid var(--acc)}
+.big{font-size:1.5rem;font-weight:800;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:12px 0;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:right}th{background:#21262d;text-align:center}td:first-child,th:first-child{text-align:left}
+.mut{color:var(--mut);font-size:.88rem}.red{color:var(--red);font-weight:700}.grn{color:var(--grn)}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--acc)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kv .card{margin:0;text-align:center}.kv .v{font-size:1.35rem;font-weight:800}
+small{color:var(--mut)}ul{padding-left:1.3em}
+
+/* Uniswap-like rounded UI: large radii, soft shadows, pill buttons (display layer only) */
+:root{--card:#171c26;--line:#262d3d}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1c2333 0,var(--bg) 60%)}
+.card{border-radius:24px;padding:20px 22px;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.verdict{border-radius:24px}
+.kv .card{border-radius:24px;padding:18px 14px}
+code{border-radius:999px;padding:2px 9px}
+table{border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+th,td{padding:9px 12px}
+.bar{border-radius:999px;height:16px}.bar i{border-radius:999px}
+.back{display:inline-block;margin:10px 0 4px;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.back:active{border-color:var(--acc)}
+.navfoot{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px}
+.navfoot a{color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:48%}
+.home{height:100dvh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;max-width:920px;margin:0 auto;box-sizing:border-box}
+.home h1{font-size:1.3rem;margin:.2em 0;line-height:1.4}
+.home .sub{color:var(--mut);font-size:.8rem;margin:2px 0 12px;line-height:1.55;overflow-wrap:anywhere}
+.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:0}
+.menu a{display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
+.menu a:active{border-color:var(--acc)}
+.menu .t{font-weight:800;font-size:.98rem;overflow-wrap:anywhere}
+.menu .d{color:var(--mut);font-size:.76rem;margin-top:3px;overflow-wrap:anywhere}
+.menu a.wide{grid-column:1/-1;border-color:var(--acc)}
+.home .foot{color:var(--mut);font-size:.72rem;margin-top:12px;line-height:1.55}
+@media (max-height:640px){.home h1{font-size:1.08rem}.home .sub{font-size:.74rem;margin-bottom:8px}.menu .t{font-size:.86rem}.menu .d{font-size:.7rem}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.home .foot{font-size:.66rem;margin-top:8px}}
+@media (max-width:380px){.menu{gap:8px}.menu a{padding:10px 12px;border-radius:20px}.home{padding:12px}}
+</style>
+</head>
+<body><div class="wrap">
+<a class="back" href="index.html">← 目次（ホーム）</a>
+<h2>8. LBP組は取引所へ送ったか（流出先分類・追加調査）</h2>
+<p class="mut">追加調査: 2026-12-21夜。LBP購入者539アドレス（tx.from基準。売却のみの2アドレスを加えた541アドレス、最終受領先基準526アドレスでも同じ結果）の全CAW Transferを、デプロイblock 14,581,472からblock 26,678,550まで全量取得して分類しました。流入合計−流出合計＝17.723兆CAWで、既存レポートの現在残高（block 26,675,784）と検算一致しています。</p>
+
+<div class="card verdict">
+<h3 style="margin-top:0">結論</h3>
+<p><span class="big">ラベル確認できる取引所への直接送金は、0人・0件・0 CAW。</span></p>
+<p>MEXC・XT・LBank・Gate・KuCoin・HTX・Bitget・Poloniex・Ourbit・Crypto.com・Bitrueの、ラベル根拠を確認できた48アドレス（確定27／推定21）に対して、LBP購入者539アドレスから直接送られたCAWは<b>1件もありませんでした</b>。541アドレス基準、最終受領先526アドレス基準でも0件です。</p>
+<p>ただし、これは「取引所へ送っていない」証明ではありません。個人の入金アドレスには通常ラベルが付かないため、入金アドレス経由の送金はこの方法では捕捉できません。実際、1ホップ先（中継アドレス→取引所）では、LBP組8アドレスから中継9アドレスへ13.70兆CAW（純購入量の2.95%）が渡り、その中継がMEXC／Bitrueへ送金している形が確認できました。うち7中継・3.66兆CAWは、受領額と取引所送金額が同額・同日で、入金アドレスの集約（sweep）に酷似しています。</p>
+<p>流出全体の内訳では、LBP終了後の純流出429.92兆CAWのうち、DEX（プール＋ルーター）への純流出が293.52兆CAW（68.3%）を占め、ラベル不明アドレスへの純流出は139.09兆CAW（32.4%）。「取引所経由で有耶無耶」という仮説は、<b>直接証拠はゼロ、状況証拠は一部（1ホップ13.70兆CAW）、残りの不明分は未確認</b>、という評価になります。</p>
+</div>
+
+<h3>8.1 直接送金（ラベル確認できる取引所宛て）</h3>
+<table>
+<tr><th>対象集合</th><th>送金者</th><th>件数</th><th>合計CAW</th><th>純購入量464.35兆比</th></tr>
+<tr><td>購入者539（確定ラベル27アドレス宛て）</td><td>0人</td><td>0件</td><td>0</td><td>0%</td></tr>
+<tr><td>購入者539（推定ラベル21アドレス宛て）</td><td>0人</td><td>0件</td><td>0</td><td>0%</td></tr>
+<tr><td>tx.from全体541</td><td>0人</td><td>0件</td><td>0</td><td>0%</td></tr>
+<tr><td>最終受領先526</td><td>0人</td><td>0件</td><td>0</td><td>0%</td></tr>
+</table>
+<p>取引所別・年別・上位送金者・初回／最終送金日は、該当が0件のため存在しません。参考として、全送信者からこの48アドレスへのCAW流入は確定分だけで2,291.09兆CAW・31,262件（MEXC 2,204.61兆／27,810件、LBank 49.68兆、Bitrue 21.11兆、XT 9.91兆、Poloniex 5.71兆ほか）あり、レジストリ自体は機能しています。その中にLBP組アドレスからの直接送金が混ざっていない、というのが実測結果です。</p>
+<p class="mut">KCEXについては、根拠を確認できるEthereumホットウォレットのラベルを見つけられなかったため未カバーです。レジストリ全48アドレスとラベル根拠は <a href="data/exchange_registry.csv">exchange_registry.csv</a> に公開しています。なお既存セクション4で「EOA」としたホルダー4位（21.842兆CAW）は、今回のラベル確認でMEXC 16、5位（8.797兆CAW）はLBank Hot Wallet 3と判明しました。既存本文の数値は変更せず、ここに追加確認として記します。</p>
+
+<h3>8.2 取引所からの出金（参考）</h3>
+<p>逆向き、取引所→LBP購入者は、MEXC 1から8件・2.692兆CAW（純購入量の0.58%）がありました。2022-04-19に5件、2022-10-30に2件、2022-11-03に1件で、受領は6アドレスです。推定ラベル分は0件でした。明細は <a href="data/withdrawals_buyers539.csv">withdrawals_buyers539.csv</a> です。</p>
+
+<h3>8.3 1ホップ間接（LBP組→中継→取引所）</h3>
+<p>LBP終了後に購入者からラベル不明アドレスへ送られ、そのアドレスがラベル確認できる取引所へCAWを送っていたものは、中継9アドレス・関与したLBP送信者8アドレス・LBP側から中継へ13.696兆CAW（純購入量の2.95%、不明宛て総流出150.90兆CAWの9.1%）でした。中継から取引所への送金総額は24.652兆CAWで、LBP由来以外も含みます。中継が本人の入金アドレスであるとは断定しません。</p>
+<table>
+<tr><th>中継アドレス</th><th>LBP側から受領</th><th>取引所へ送金</th><th>宛先</th><th>受領日→送金日</th></tr>
+<tr><td><code>0x7303d5e0bec9e1f3dfb53fbba40b703b80008845</code></td><td>8.001兆（3件）</td><td>13.956兆（12件）</td><td>MEXC</td><td>2022-11-25 → 2022-09-15〜12-04</td></tr>
+<tr><td><code>0x63a454f0627ce7a9ddefec7991e7130f69f09ffc</code></td><td>2.038兆（1件）</td><td>7.038兆（3件）</td><td>MEXC</td><td>2024-02-16 → 同日ほか</td></tr>
+<tr><td><code>0x327304fd15d1c96af09d41444c64da7a05ed87c7</code></td><td>1.519兆（2件）</td><td>1.519兆（2件）</td><td>MEXC</td><td>2022-04-19 → 同日</td></tr>
+<tr><td><code>0x82ac2d38e6198f35ebf0954f6d737917c4c0edba</code></td><td>0.600兆（1件）</td><td>0.600兆（1件）</td><td>MEXC</td><td>2022-05-01 → 同日</td></tr>
+<tr><td><code>0xf2d2da637bdfca681e9194ecae32eb82001ce5b7</code></td><td>0.580兆（2件）</td><td>0.580兆（2件）</td><td>MEXC</td><td>2022-04-19 → 同日</td></tr>
+<tr><td><code>0xbe6e0157231e6b94965fb9655d6b88ef59c5248e</code></td><td>0.500兆（1件）</td><td>0.500兆（1件）</td><td>MEXC</td><td>2022-10-27 → 同日</td></tr>
+<tr><td><code>0x2933259fee8a5adf165e5c7a1e6de94b8b45657a</code></td><td>0.399兆（2件）</td><td>0.399兆（2件）</td><td>MEXC</td><td>2022-04-19 → 同日ほか</td></tr>
+<tr><td><code>0xf9c7401b5a2d2f001521fa856f96e1009869a9cf</code></td><td>0.042兆（2件）</td><td>0.042兆（1件）</td><td>MEXC</td><td>2022-04-19 → 同日</td></tr>
+<tr><td><code>0x0b49f9a84cc73be5a7feb993418458cdac206bf2</code></td><td>0.017兆（1件）</td><td>0.017兆（1件）</td><td>Bitrue</td><td>2022-04-19 → 同日</td></tr>
+</table>
+<p>下の7中継（合計3.658兆CAW）は受領額と取引所送金額が同額で、多くは同日中の送金です。これは個人入金アドレスがホットウォレットへ集約される動きに酷似しますが、本人のものか、第三者への売却・譲渡かはオンチェーンでは区別できません。上の2中継は取引所送金額がLBP側受領額を上回り、他の資金も混ざっています。全件は <a href="data/one_hop_intermediaries.csv">one_hop_intermediaries.csv</a> です。</p>
+
+<h3>8.4 流出先分類（LBP終了後、購入者539アドレス）</h3>
+<p>総流出（gross）は買い戻し・裁定の回転を含むため、流入を差し引いた純流出（net）で見ます。</p>
+<table>
+<tr><th>流出先分類</th><th>送信者</th><th>総流出</th><th>総流入</th><th>純流出</th><th>純購入量比</th></tr>
+<tr><td>DEXプール</td><td>412人</td><td>494.557兆（2,410件）</td><td>226.723兆</td><td><b>267.834兆</b></td><td>57.7%</td></tr>
+<tr><td>DEXルーター／アグリゲーター</td><td>47人</td><td>77.421兆（155件）</td><td>51.762兆</td><td><b>25.658兆</b></td><td>5.5%</td></tr>
+<tr><td>Balancer Vault等</td><td>1人</td><td>0.075兆（2件）</td><td>0.046兆</td><td>0.029兆</td><td>0.0%</td></tr>
+<tr><td>ラベル確認できる取引所</td><td>0人</td><td>0</td><td>2.692兆（出金）</td><td>−2.692兆</td><td>−0.6%</td></tr>
+<tr><td>LBP組内での移動</td><td>4人</td><td>4.599兆（4件）</td><td>4.599兆</td><td>0</td><td>0%</td></tr>
+<tr><td>ラベル不明アドレス</td><td>87人</td><td>150.901兆（158件）</td><td>11.814兆</td><td><b>139.087兆</b></td><td>30.0%</td></tr>
+<tr><td>合計（純流出）</td><td>—</td><td>727.553兆</td><td>297.637兆</td><td><b>429.916兆</b></td><td>92.6%</td></tr>
+</table>
+<p>年別では、LBP終了後の総流出の大部分が2022年（2,591件・688.79兆CAW）で、2023年14.15兆、2024年11.66兆、2025年5.54兆、2026年7.42兆CAWです。出口の大半は2022年中に使われています。</p>
+<p>ラベル不明の受領先は105アドレスで、うちコントラクトは16アドレス（受領19.770兆CAW）。現在も受領額の90%以上を保持しているのは12アドレス・22.364兆CAWで、残高ゼロは85アドレス・118.453兆CAWでした。つまり不明分も大半はその先へ動いており、2ホップ目以降は本調査では追っていません。ブリッジ／ラッパー／名前ミント／バーンと根拠を持って分類できた流出は、確認範囲では見つかりませんでした（バーン宛ては0件）。</p>
+
+<h3>8.5 464.35兆と17.72兆の差はどこへ行ったか</h3>
+<table>
+<tr><th>項目</th><th>CAW</th><th>差446.627兆に占める割合</th></tr>
+<tr><td>LBP純購入量</td><td>464.351兆</td><td>—</td></tr>
+<tr><td>現在残高（56アドレス）</td><td>17.723兆</td><td>—（純購入量の3.8%）</td></tr>
+<tr><td>差</td><td>446.627兆</td><td>100%</td></tr>
+<tr><td>うちDEXへの純流出（LBP終了後）</td><td>293.522兆</td><td>65.7%</td></tr>
+<tr><td>うち購入者アドレスに純では届かなかった分（ルーター／sink経由等）</td><td>16.711兆</td><td>3.7%</td></tr>
+<tr><td>うちラベル不明アドレスへの純流出</td><td>139.087兆</td><td>31.1%</td></tr>
+<tr><td>うち取引所（直接は0、出金で流入）</td><td>−2.692兆</td><td>−0.6%</td></tr>
+</table>
+<p>説明できるのは差の約69.5%（DEX純流出＋購入者に届かなかった分）で、説明できないのは約31.1%（139.09兆CAW）のラベル不明宛て純流出です。その中には、1ホップで取引所到達が確認できた13.70兆CAW（総流出ベース）が含まれます。残りは、自己ウォレットへの移動、OTC／第三者への譲渡、未捕捉の入金アドレス経由、2ホップ目以降の移動のいずれか、またはその組み合わせであり、内訳は証明できません。</p>
+
+<h3>8.6 仮説の評価と限界</h3>
+<ul>
+<li><b>直接証拠</b>: なし。ラベル確認できる取引所への直接送金は0人・0件・0 CAWでした。</li>
+<li><b>状況証拠</b>: 1ホップ9中継・13.70兆CAW（純購入量の2.95%）。うち7中継・3.66兆CAWは同額・同日で入金アドレス集約に酷似します。</li>
+<li><b>未確認</b>: ラベル不明宛て純流出139.09兆CAW（差の31.1%）。個人入金アドレスはラベルが付かず捕捉できないため、ここに取引所経由分が含まれていても本調査では分離できません。KCEXも未カバーです。</li>
+</ul>
+<p>取引所への入金は内部台帳で処理されるため、オンチェーン追跡はそこで切れます。入金後に売却したか、出金先が本人かは証明できません。また、送金＝売却ではありません。DEXへの純流出も、売却と流動性提供・裁定の区別は完全にはできません。</p>
+<p class="mut">方法: 公開RPCのeth_getLogsで、購入者539／tx.from 541／最終受領先526の和集合550アドレスの流入・流出と、取引所レジストリ48アドレスへの流入を、block 14,581,472〜26,678,550で全量取得（エラーなし）。価格換算は行っていません。生データと再現スクリプトはリポジトリ外の調査ディレクトリに保存し、集計CSV／JSONを <a href="data/analysis_summary.json">analysis_summary.json</a>、<a href="data/direct_transfers_buyers539.csv">direct_transfers_buyers539.csv</a>（0件のため見出しのみ）、<a href="data/exchange_registry.csv">exchange_registry.csv</a> として公開しています。</p>
+
+<div class="navfoot"><a href="07.html">← 7. 方法と限界</a><a href="index.html">目次へ →</a></div>
+</div></body></html>

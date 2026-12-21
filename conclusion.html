@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結論｜ETH CAW 深掘りレポート</title>
+<meta name="description" content="Ethereum CAW（A Hunters Dream）のBalancer LBP参加者539アドレスを全量特定したオンチェーン調査レポート。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#f0b90b;--red:#f85149;--grn:#3fb950;--blu:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.65rem;line-height:1.4;margin:.4em 0}h2{font-size:1.3rem;border-bottom:2px solid var(--acc);padding-bottom:6px;margin-top:2.2em}h3{font-size:1.05rem;margin-top:1.6em;color:var(--acc)}
+a{color:var(--blu)}code{font-family:ui-monospace,monospace;font-size:.82em;word-break:break-all;background:#21262d;padding:1px 5px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.verdict{border:2px solid var(--acc)}
+.big{font-size:1.5rem;font-weight:800;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:12px 0;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:right}th{background:#21262d;text-align:center}td:first-child,th:first-child{text-align:left}
+.mut{color:var(--mut);font-size:.88rem}.red{color:var(--red);font-weight:700}.grn{color:var(--grn)}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--acc)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kv .card{margin:0;text-align:center}.kv .v{font-size:1.35rem;font-weight:800}
+small{color:var(--mut)}ul{padding-left:1.3em}
+
+/* Uniswap-like rounded UI: large radii, soft shadows, pill buttons (display layer only) */
+:root{--card:#171c26;--line:#262d3d}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1c2333 0,var(--bg) 60%)}
+.card{border-radius:24px;padding:20px 22px;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.verdict{border-radius:24px}
+.kv .card{border-radius:24px;padding:18px 14px}
+code{border-radius:999px;padding:2px 9px}
+table{border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+th,td{padding:9px 12px}
+.bar{border-radius:999px;height:16px}.bar i{border-radius:999px}
+.back{display:inline-block;margin:10px 0 4px;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.back:active{border-color:var(--acc)}
+.navfoot{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px}
+.navfoot a{color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:48%}
+.home{height:100dvh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;max-width:920px;margin:0 auto;box-sizing:border-box}
+.home h1{font-size:1.3rem;margin:.2em 0;line-height:1.4}
+.home .sub{color:var(--mut);font-size:.8rem;margin:2px 0 12px;line-height:1.55;overflow-wrap:anywhere}
+.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:0}
+.menu a{display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
+.menu a:active{border-color:var(--acc)}
+.menu .t{font-weight:800;font-size:.98rem;overflow-wrap:anywhere}
+.menu .d{color:var(--mut);font-size:.76rem;margin-top:3px;overflow-wrap:anywhere}
+.menu a.wide{grid-column:1/-1;border-color:var(--acc)}
+.home .foot{color:var(--mut);font-size:.72rem;margin-top:12px;line-height:1.55}
+@media (max-height:640px){.home h1{font-size:1.08rem}.home .sub{font-size:.74rem;margin-bottom:8px}.menu .t{font-size:.86rem}.menu .d{font-size:.7rem}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.home .foot{font-size:.66rem;margin-top:8px}}
+@media (max-width:380px){.menu{gap:8px}.menu a{padding:10px 12px;border-radius:20px}.home{padding:12px}}
+</style>
+</head>
+<body><div class="wrap">
+<a class="back" href="index.html">← 目次（ホーム）</a>
+
+<p class="mut">Guppy's Guide 調査レポート（コミュニティによる調査・非公式）／実測日時: 2026-12-21 11:01–11:32 JST</p>
+<h1>ETH CAW 深掘りレポート<br>Balancer LBP組が全員売ったら、価格はいくらになるか</h1>
+<p>対象: Ethereum 上の CAW（A Hunters Dream）<code>0xf3b9569F82B18aEf890De263B84189bd33EBe452</code>。デプロイ直後の Balancer LBP（Copper Launch）のスワップ全1,338件をオンチェーンで全量取得し、購入者539アドレスを特定。現在の流動性プールとCEX板を実測して、全売り時の価格インパクトを計算しました。数字はすべて実測値で、推定・仮定にはその旨を明記しています。</p>
+
+<div class="card verdict">
+<h3 style="margin-top:0">結論</h3>
+<p><span class="big">LBP組は、もうほぼいない。</span></p>
+<p>LBP購入者539アドレスのうち、現在もCAW残高があるのは<b>56アドレスだけ</b>で、483アドレス（89.6%）は残高ゼロ。現在の保有合計は約<b>17.72兆CAW</b>で、LBPで純購入された464.35兆CAWの<b>約3.8%</b>しか残っていません。</p>
+<p>その17.72兆CAWを<b>今すぐ全部売った場合</b>（現在価格 $0.00000001064）:</p>
+<ul>
+<li><b>アービトラージなし</b>（主プール Uniswap V2 へ一括売却）: 価格は <b>$0.00000000541</b> へ <span class="red">−49.1%</span>。受取総額は約88.3 ETH（約$134,000）。spot換算価値 $188,450 の約71%しか回収できません。</li>
+<li><b>アービトラージあり</b>（CEX買い板＋DEXへ最適配分）: 受取は約$143,000まで改善し、売後プール価格は約$0.00000000588（<span class="red">−44.7%</span>）。CEXの板が薄いため、改善幅は小さいです。</li>
+</ul>
+<p>仮にLBP組が<b>当時の純購入量464.35兆CAWを今も持っていて全部売ったら</b>、価格は約<b>$0.000000000080</b>（<span class="red">−99.25%</span>）まで落ち、受取は約$427,000（最適配分でも約$452,000）。主プールのETH側は308 ETH（約$468,000）しかなく、それがDEXから引き出せる上限に近いからです。spot換算では約$494万の価値に見えても、実際に現金化できるのはその1割弱です。</p>
+</div>
+
+<div class="kv">
+<div class="card"><div class="v">$0.00000001064</div><small>現在価格（2026-12-21 11:02 JST、主プール実測）</small></div>
+<div class="card"><div class="v">約$709万</div><small>時価総額（総供給666.67兆CAW×価格）</small></div>
+<div class="card"><div class="v">約$93.6万</div><small>主プールTVL（全DEX流動性の約98%）</small></div>
+<div class="card"><div class="v">539 → 56</div><small>LBP購入者 → 現在も残高があるアドレス</small></div>
+</div>
+
+
+<div class="navfoot"><a href="index.html">← 目次</a><a href="01.html">1. デプロイと初期配分 →</a></div>
+</div></body></html>

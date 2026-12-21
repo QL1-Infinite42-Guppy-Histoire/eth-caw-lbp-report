@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6. 考察｜ETH CAW 深掘りレポート</title>
+<meta name="description" content="Ethereum CAW（A Hunters Dream）のBalancer LBP参加者539アドレスを全量特定したオンチェーン調査レポート。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#f0b90b;--red:#f85149;--grn:#3fb950;--blu:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.65rem;line-height:1.4;margin:.4em 0}h2{font-size:1.3rem;border-bottom:2px solid var(--acc);padding-bottom:6px;margin-top:2.2em}h3{font-size:1.05rem;margin-top:1.6em;color:var(--acc)}
+a{color:var(--blu)}code{font-family:ui-monospace,monospace;font-size:.82em;word-break:break-all;background:#21262d;padding:1px 5px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.verdict{border:2px solid var(--acc)}
+.big{font-size:1.5rem;font-weight:800;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:12px 0;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:right}th{background:#21262d;text-align:center}td:first-child,th:first-child{text-align:left}
+.mut{color:var(--mut);font-size:.88rem}.red{color:var(--red);font-weight:700}.grn{color:var(--grn)}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--acc)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kv .card{margin:0;text-align:center}.kv .v{font-size:1.35rem;font-weight:800}
+small{color:var(--mut)}ul{padding-left:1.3em}
+
+/* Uniswap-like rounded UI: large radii, soft shadows, pill buttons (display layer only) */
+:root{--card:#171c26;--line:#262d3d}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1c2333 0,var(--bg) 60%)}
+.card{border-radius:24px;padding:20px 22px;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.verdict{border-radius:24px}
+.kv .card{border-radius:24px;padding:18px 14px}
+code{border-radius:999px;padding:2px 9px}
+table{border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+th,td{padding:9px 12px}
+.bar{border-radius:999px;height:16px}.bar i{border-radius:999px}
+.back{display:inline-block;margin:10px 0 4px;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.back:active{border-color:var(--acc)}
+.navfoot{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px}
+.navfoot a{color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:48%}
+.home{height:100dvh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;max-width:920px;margin:0 auto;box-sizing:border-box}
+.home h1{font-size:1.3rem;margin:.2em 0;line-height:1.4}
+.home .sub{color:var(--mut);font-size:.8rem;margin:2px 0 12px;line-height:1.55;overflow-wrap:anywhere}
+.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:0}
+.menu a{display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
+.menu a:active{border-color:var(--acc)}
+.menu .t{font-weight:800;font-size:.98rem;overflow-wrap:anywhere}
+.menu .d{color:var(--mut);font-size:.76rem;margin-top:3px;overflow-wrap:anywhere}
+.menu a.wide{grid-column:1/-1;border-color:var(--acc)}
+.home .foot{color:var(--mut);font-size:.72rem;margin-top:12px;line-height:1.55}
+@media (max-height:640px){.home h1{font-size:1.08rem}.home .sub{font-size:.74rem;margin-bottom:8px}.menu .t{font-size:.86rem}.menu .d{font-size:.7rem}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.home .foot{font-size:.66rem;margin-top:8px}}
+@media (max-width:380px){.menu{gap:8px}.menu a{padding:10px 12px;border-radius:20px}.home{padding:12px}}
+</style>
+</head>
+<body><div class="wrap">
+<a class="back" href="index.html">← 目次（ホーム）</a>
+<h2>6. 考察</h2>
+<h3>① LBPは「配布」としては機能し、「価格発見」としては歪んでいた</h3>
+<p>70%の供給を3日間で539アドレスに配り、844 ETH（当時約$260万規模）を集めた点では配布装置として機能しました。しかし初期ETH側1.88 ETHという極端な薄さが開始11分で78倍のスパイクを生み、早期参加者ほど圧倒的に有利な構造でした。買いVWAPと売りVWAPの差は、LBP期間内ですでに「買って売り抜ける」動きが利益を上げていたことを示します。</p>
+<h3>② LBP組の売り圧は、もう過去のもの</h3>
+<p>購入者の89.6%は残高ゼロで、残っているのは純購入量の3.8%だけです。「LBP組が一斉に売る」シナリオの現実的な上限は17.72兆CAWで、価格インパクトは約−45〜−49%。痛いが致命傷ではない水準です。むしろ現在の売り圧リスクは、LBP組よりも、4位ホルダー（21.842兆）や各1%ホルダー7アドレス、MEXCウォレット残高（顧客資産の集計とみられ、単独主体の売りとは限らない）の側にあります。</p>
+<h3>③ 時価総額$709万の「出口」は$50万未満</h3>
+<p>DEX流動性の対価側合計は約$48万、CEX買い板はspotの50%以上で約$2.4万。つまり全ホルダーが出口に向かえば、回収できる総額は時価総額の1割にも届きません。これはCAW固有の欠陥というより、低流動性トークン全般の構造ですが、CAWは主プールLPがバーン済みで流動性が逃げない分、「薄いまま安定している」状態が続いています。価格は2022-06-04のATH（出典により$0.0000001642〜$0.000000186）から約−93%の位置にあります。</p>
+<h3>④ 歴史の傷跡</h3>
+<p>2022-10-27のTeam Financeロッカー事件でCAW流動性が抜かれた（損失は出典により$13M〜$15.8M、約$7M返還報道）こと、MEXC先物・Poloniex・HTX・Bitrueの上場廃止が続いたことは、流動性の細りと無関係ではないでしょう。旧開発（cawdevelopment）は2023-08で停止し、2024-04-17にGilgameshがフォークしてほぼ単独で継続。プロトコルはテストネット段階で、メインネット本稼働は未了です。トークンの価値は現状、プロトコルの実需ではなく、コミュニティの継続と流動性の維持に依存しています。</p>
+
+
+<div class="navfoot"><a href="05.html">← 5. 全売りシミュレーション</a><a href="07.html">7. 方法と限界 →</a></div>
+</div></body></html>

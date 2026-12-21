@@ -1,0 +1,13 @@
+{
+  "rpc": "https://rpc.mevblocker.io",
+  "start_block": 14581472,
+  "end_block": 26678550,
+  "chunk": 10000,
+  "union_size": 550,
+  "tx_from_size": 541,
+  "final_size": 526,
+  "exchange_addresses": 48,
+  "errors": [],
+  "stop_reason": [],
+  "fetched_at_unix": 1797853612
+}
