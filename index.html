@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETH CAW 深掘りレポート｜Balancer LBP組が全員売ったら価格はいくらになるか</title>
+<meta name="description" content="Ethereum CAW（A Hunters Dream）のBalancer LBP参加者539アドレスを全量特定し、現在の流動性プール実測から全売り時の価格インパクトを計算したオンチェーン調査レポート。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#f0b90b;--red:#f85149;--grn:#3fb950;--blu:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.65rem;line-height:1.4;margin:.4em 0}h2{font-size:1.3rem;border-bottom:2px solid var(--acc);padding-bottom:6px;margin-top:2.2em}h3{font-size:1.05rem;margin-top:1.6em;color:var(--acc)}
+a{color:var(--blu)}code{font-family:ui-monospace,monospace;font-size:.82em;word-break:break-all;background:#21262d;padding:1px 5px;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.verdict{border:2px solid var(--acc)}
+.big{font-size:1.5rem;font-weight:800;color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:12px 0;display:block;overflow-x:auto;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:right}th{background:#21262d;text-align:center}td:first-child,th:first-child{text-align:left}
+.mut{color:var(--mut);font-size:.88rem}.red{color:var(--red);font-weight:700}.grn{color:var(--grn)}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--acc)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kv .card{margin:0;text-align:center}.kv .v{font-size:1.35rem;font-weight:800}
+small{color:var(--mut)}ul{padding-left:1.3em}
+</style>
+</head>
+<body><div class="wrap">
+<p class="mut">Guppy's Guide 調査レポート（コミュニティによる調査・非公式）／実測日時: 2026-12-21 11:01–11:32 JST</p>
+<h1>ETH CAW 深掘りレポート<br>Balancer LBP組が全員売ったら、価格はいくらになるか</h1>
+<p>対象: Ethereum 上の CAW（A Hunters Dream）<code>0xf3b9569F82B18aEf890De263B84189bd33EBe452</code>。デプロイ直後の Balancer LBP（Copper Launch）のスワップ全1,338件をオンチェーンで全量取得し、購入者539アドレスを特定。現在の流動性プールとCEX板を実測して、全売り時の価格インパクトを計算しました。数字はすべて実測値で、推定・仮定にはその旨を明記しています。</p>
+
+<div class="card verdict">
+<h3 style="margin-top:0">結論</h3>
+<p><span class="big">LBP組は、もうほぼいない。</span></p>
+<p>LBP購入者539アドレスのうち、現在もCAW残高があるのは<b>56アドレスだけ</b>で、483アドレス（89.6%）は残高ゼロ。現在の保有合計は約<b>17.72兆CAW</b>で、LBPで純購入された464.35兆CAWの<b>約3.8%</b>しか残っていません。</p>
+<p>その17.72兆CAWを<b>今すぐ全部売った場合</b>（現在価格 $0.00000001064）:</p>
+<ul>
+<li><b>アービトラージなし</b>（主プール Uniswap V2 へ一括売却）: 価格は <b>$0.00000000541</b> へ <span class="red">−49.1%</span>。受取総額は約88.3 ETH（約$134,000）。spot換算価値 $188,450 の約71%しか回収できません。</li>
+<li><b>アービトラージあり</b>（CEX買い板＋DEXへ最適配分）: 受取は約$143,000まで改善し、売後プール価格は約$0.00000000588（<span class="red">−44.7%</span>）。CEXの板が薄いため、改善幅は小さいです。</li>
+</ul>
+<p>仮にLBP組が<b>当時の純購入量464.35兆CAWを今も持っていて全部売ったら</b>、価格は約<b>$0.000000000080</b>（<span class="red">−99.25%</span>）まで落ち、受取は約$427,000（最適配分でも約$452,000）。主プールのETH側は308 ETH（約$468,000）しかなく、それがDEXから引き出せる上限に近いからです。spot換算では約$494万の価値に見えても、実際に現金化できるのはその1割弱です。</p>
+</div>
+
+<div class="kv">
+<div class="card"><div class="v">$0.00000001064</div><small>現在価格（2026-12-21 11:02 JST、主プール実測）</small></div>
+<div class="card"><div class="v">約$709万</div><small>時価総額（総供給666.67兆CAW×価格）</small></div>
+<div class="card"><div class="v">約$93.6万</div><small>主プールTVL（全DEX流動性の約98%）</small></div>
+<div class="card"><div class="v">539 → 56</div><small>LBP購入者 → 現在も残高があるアドレス</small></div>
+</div>
+
+<h2>1. デプロイと初期配分</h2>
+<table>
+<tr><th>項目</th><th>実測値</th></tr>
+<tr><td>デプロイ</td><td>2022-04-14 13:41:34 JST（block 14,581,472）</td></tr>
+<tr><td>総供給</td><td>666,666,666,666,666 CAW（666.67兆）</td></tr>
+<tr><td>初期受領</td><td>デプロイヤー <code>0x36b59455afeedf0866fe6e775fe7651bbbe3e005</code> が全量</td></tr>
+<tr><td>初期配分</td><td>70%（466.67兆）をLBPへ投入／30%（200兆）をデプロイヤーが保持</td></tr>
+<tr><td>保持分200兆の行方</td><td>block 14,600,818 で <code>0xbaeedcccbfb112d4a921daa635ac2276307a1705</code> へ全量移動（現在残高ゼロ）</td></tr>
+<tr><td>デプロイヤー現在残高</td><td>777 CAW</td></tr>
+</table>
+<p class="mut">同日はMuskのTwitter買収提案が公表された日です。サイト・ホワイトペーパー・チーム公表なしで始まりました。「Ryoshiが作った」という説は、SHIBデプロイヤー系譜からの資金経路を根拠にコミュニティ調査が提示していますが、人物特定はできておらず<b>未確認</b>です。</p>
+
+<h2>2. Balancer LBP の実態</h2>
+<table>
+<tr><th>項目</th><th>実測値</th></tr>
+<tr><td>プール</td><td><code>0x526217f24e8f427fdb369a23f133c8a046e5b04e</code>（"CAW Copper LBP"）</td></tr>
+<tr><td>方式</td><td>Balancer V2 Liquidity Bootstrapping Pool（Copper Launch経由）</td></tr>
+<tr><td>投入量</td><td>466,666,666,666,666 CAW ＋ わずか <b>1.88 WETH</b></td></tr>
+<tr><td>ウェイト（WETH/CAW）</td><td>初期 1%/99% → 最終 99%/1%（約3日で遷移）</td></tr>
+<tr><td>期間</td><td>2022-04-14 14:44:55 JST 〜 04-17 14:44:54 JST</td></tr>
+<tr><td>スワップ手数料</td><td>2.5%</td></tr>
+</table>
+<h3>スワップ全実績（全1,338件を全量取得）</h3>
+<table>
+<tr><th>項目</th><th>値</th></tr>
+<tr><td>買い</td><td>1,079件：1,309.151 ETH → 569.287兆 CAW（約$400万、ETH/USD近似換算）</td></tr>
+<tr><td>売り</td><td>259件：104.936兆 CAW → 465.114 ETH</td></tr>
+<tr><td>純流入／純流出</td><td>844.037 ETH ／ 464.351兆 CAW（exit時の残量と検算一致）</td></tr>
+<tr><td>買い単価の推移</td><td>初回 約$0.00000000137 → 開始約11分後に最高 約$0.000000107（約78倍）→ 最終 約$0.0000000116</td></tr>
+<tr><td>買いVWAP／売りVWAP</td><td>2.30e-12 ETH/CAW ／ 4.43e-12 ETH/CAW</td></tr>
+<tr><td>終了時の引き出し</td><td>845.917 WETH と 2.316兆 CAW。うち16.881 ETHが5アドレスへ（Copper側手数料とみられる）、829.036 WETHと残CAWはデプロイヤーへ</td></tr>
+</table>
+<p>初期ETH側が1.88 ETHしかない極端な設計のため、開始直後の価格は買い圧で一気に約78倍まで跳ね、その後はウェイト遷移（CAWウェイト99%→1%）による機械的な価格下落圧力と売りで戻しました。売りVWAPが買いVWAPより高いのは、初期に安く買って高値圏で売り抜けた参加者がいたことを示します。残った2.316兆CAWは後に <code>0x5e7028f9221f1253fae459cb8c80239b1d0a9b8d</code> へ移動し、現在も同額が保持されています。</p>
+
+<h2>3. LBP参加者は誰で、今どうなっているか</h2>
+<p>購入者<b>539アドレス</b>、売却者169、全体541アドレス。集中度は上位10購入者で購入CAWの22.6%、上位50で62.9%、上位100で81.5%。中央値の購入者は0.60 ETHで1,543億CAWを買っています。10 ETH以上支払ったのは32アドレスだけです。</p>
+<table>
+<tr><th>#</th><th>アドレス</th><th>購入CAW</th><th>支払ETH</th><th>現在残高</th></tr>
+<tr><td>1</td><td><code>0x6a11a143d2ded7cd6829135b577289fb119ca210</code></td><td>17.149兆</td><td>51.51</td><td>0</td></tr>
+<tr><td>2</td><td><code>0x2a925dfec510c1f916099483a21fd23bfc8cdfea</code></td><td>14.808兆</td><td>40.85</td><td>0</td></tr>
+<tr><td>3</td><td><code>0x054b905ca86e9a2520b4239f716c9a26db8e545c</code></td><td>14.219兆</td><td>30.00</td><td>0</td></tr>
+<tr><td>4</td><td><code>0x0cac9c3d7196f5bbd76fadcd771fb69b772c0f9d</code></td><td>12.747兆</td><td>16.75</td><td>0</td></tr>
+<tr><td>5</td><td><code>0x3c8cbd613857965267bcd4bdec7b794dd53969a0</code></td><td>11.943兆</td><td>15.90</td><td>ダスト</td></tr>
+<tr><td>6</td><td><code>0x5fc56487866ca6701ef793e55ca24ccf889825cf</code></td><td>11.672兆</td><td>20.40</td><td>0</td></tr>
+<tr><td>7</td><td><code>0x05b9f94d1dffadf502d6d75a484b998f68eed944</code></td><td>11.657兆</td><td>12.97</td><td>約0</td></tr>
+<tr><td>8</td><td><code>0x9f5f7b714fd3515a74788af686d85e2d67d0b81a</code></td><td>11.633兆</td><td>20.95</td><td>0</td></tr>
+<tr><td>9</td><td><code>0xbd2464b1abcebd5393b6ddd2ff7ffa92a4752098</code></td><td>11.620兆</td><td>19.95</td><td>0</td></tr>
+<tr><td>10</td><td><code>0xdcfb68df7f9538d6c9058bbb1a7b5147c6534fe2</code></td><td>11.403兆</td><td>24.00</td><td>約0</td></tr>
+<tr><td>14</td><td><code>0xff2222cd3e7eb0271bd080a2834834ef73e4a952</code></td><td>9.194兆</td><td>10.40</td><td><b>7.1兆</b></td></tr>
+</table>
+<p class="mut">全541アドレス分は <a href="data/participants_by_tx_from.csv">participants_by_tx_from.csv</a>、スワップ全件は <a href="data/swaps.csv">swaps.csv</a> に公開しています。参加者特定はSwapイベントのtx.fromベースです。現在残高はその後の売買・移動・ブリッジを追跡していないため「買った分を今も持っている」証明にはならず、残高ゼロも売却とは限らず移動の可能性があります。</p>
+<div class="card">
+<p><b>現在も持っているLBP組</b>: 56アドレス、合計約17.72兆CAW。うち1兆CAW超は4アドレスのみです。</p>
+<ul>
+<li><code>0xff2222cd3e7eb0271bd080a2834834ef73e4a952</code> — 7.1兆CAW（LBPで9.194兆購入、現在のホルダー7位）</li>
+<li><code>0x6607e2abd35e4cbd439642d12e242bef572dd581</code> — 4.276兆CAW（購入量と同額＝一度も動かしていない）</li>
+<li><code>0xb9f0d036395fb99fa31d8d7a49c495d5f20833de</code> — 2.5兆CAW</li>
+<li><code>0x37b3fae959f171767e34e33eaf7ee6e7be2842c3</code> — 2.2兆CAW</li>
+</ul>
+</div>
+
+<h2>4. 現在の価格と流動性プール</h2>
+<table>
+<tr><th>ソース</th><th>価格 USD</th><th>時価総額</th><th>24h出来高</th></tr>
+<tr><td>オンチェーン主プール（reservesから算出）</td><td>$0.000000010640</td><td>$7,093,015</td><td>—</td></tr>
+<tr><td>DexScreener（主プール）</td><td>$0.00000001064</td><td>$7,094,002</td><td>$14,920</td></tr>
+<tr><td>CoinGecko</td><td>$0.000000010566</td><td>$7,042,678</td><td>$186,397（CEX+DEX）</td></tr>
+</table>
+<p>出来高の約92%はCEX（MEXC・XT.COM・KCEX・LBank等）で、DEX出来高は1日約$1.5万。バーン済み（deadアドレス合計約93.13兆CAW、総供給の約14%）を除く実質供給は573.54兆CAWで、主プール価格換算で約$610万です。ホルダー数は約26,892。</p>
+<table>
+<tr><th>プール</th><th>CAW残高</th><th>対価残高</th><th>TVL</th></tr>
+<tr><td><b>Uniswap V2 CAW/WETH</b> <code>0x48d20b3e529fb3dd7d91293f80638df582ab2daa</code></td><td>44.002兆</td><td>308.2455 WETH</td><td><b>$936,320</b></td></tr>
+<tr><td>Curve QOM/O/CAW（tricrypto）</td><td>0.541兆</td><td>QOM 5.619兆 / O 61.29億</td><td>$17,371</td></tr>
+<tr><td>Curve CAW/WETH</td><td>0.0688兆</td><td>0.48746 ETH</td><td>$1,473</td></tr>
+<tr><td>その他28プール（UniV3/V4・Balancer等）</td><td>—</td><td>—</td><td>合計 約$1,400</td></tr>
+</table>
+<p>全31プールのTVL合計は約$956,569で、主プール1つが約98%を占めます。主プールのLPトークンは99.9956%がdeadアドレスへ送付済み（実質バーン）で、流動性の引き抜きはほぼ不可能です。つまり流動性は「薄いが、逃げない」状態です。</p>
+<h3>主要ホルダー</h3>
+<p>上位10で総供給の44.71%、上位100で68.84%。ただし上位3はMEXCウォレット（95.987兆、14.40%）、バーン（92.814兆、13.92%）、主プール（44.002兆、6.60%）で、これを除く4〜10位の合計は9.79%です。4位は21.842兆CAW（3.28%）のEOA。9〜15位の7アドレスがちょうど各1.000%（6.667兆）で並んでおり、初期配分の痕跡とみられます（残高の事実として記載。同一主体かは未確認）。</p>
+
+<h2>5. 全売りシミュレーション</h2>
+<p>モデル: 主プールは定数積（x=308.2455 WETH、y=44.002兆CAW、手数料0.3%）。売却受取 <code>eth_out = x × 0.997·caw_in / (y + 0.997·caw_in)</code>。ETH価格は実測時 $1,518.13。「アービトラージあり」は、MEXC（USDT/USDC）・XT.COM・LBankの買い板（実測スナップショット）と主プールへ、限界価格が均等になるよう最適配分した場合です。CEX買い板はspot価格の50%以上で見ても合計約$23,681分しかなく、板は非常に薄いです。</p>
+<table>
+<tr><th>シナリオ</th><th>売却量</th><th>spot換算価値</th><th>アビなし受取／売後価格</th><th>アビあり受取／売後価格</th></tr>
+<tr><td><b>LBP組の現在保有を全売り</b></td><td>17.72兆</td><td>$188,450</td><td>$134,060 ／ $5.41e-9（−49.1%）</td><td>$143,424 ／ $5.88e-9（−44.7%）</td></tr>
+<tr><td>うち最大保有者1人（7.1兆）</td><td>7.1兆</td><td>$75,508</td><td>$64,849 ／ $7.89e-9（−25.8%）</td><td>$68,197 ／ $8.53e-9（−19.8%）</td></tr>
+<tr><td><b>LBP純購入量を今も持っていたら（仮定）</b></td><td>464.35兆</td><td>$4,938,326</td><td>$427,340 ／ $7.99e-11（−99.25%）</td><td>$451,797 ／ $9.13e-11（−99.14%）</td></tr>
+<tr><td>参考: ホルダー4位（21.842兆）全売り</td><td>21.842兆</td><td>$232,287</td><td>$154,921 ／ $4.75e-9（−55.3%）</td><td>$166,051 ／ $5.14e-9（−51.6%）</td></tr>
+<tr><td>参考: MEXCウォレット（95.987兆）全売り</td><td>95.987兆</td><td>$1,020,812</td><td>$320,563 ／ $1.05e-9（−90.1%）</td><td>$341,768 ／ $1.10e-9（−89.7%）</td></tr>
+</table>
+<h3>価格がどこまで落ちるのに何兆売ればいいか（主プールのみ）</h3>
+<table>
+<tr><th>売後価格</th><th>必要な売却量</th><th>spot換算</th></tr>
+<tr><td>90%（−10%）</td><td>2.38兆 CAW</td><td>$25,351</td></tr>
+<tr><td>75%（−25%）</td><td>6.82兆 CAW</td><td>$72,502</td></tr>
+<tr><td>50%（−50%）</td><td>18.25兆 CAW</td><td>$194,125</td></tr>
+<tr><td>25%（−75%）</td><td>44.07兆 CAW</td><td>$468,660</td></tr>
+<tr><td>10%（−90%）</td><td>95.29兆 CAW</td><td>$1,013,373</td></tr>
+<tr><td>1%（−99%）</td><td>396.61兆 CAW</td><td>$4,217,942</td></tr>
+</table>
+<p class="mut">注意: これは「今すぐ一括で売る」場合の計算です。時間をかけて売れば、新規買い手やアービトラージが板・プールを補充するため、実際の下落はこれより緩やかになり得ます。逆に、下落を見た他のホルダーの連鎖売りが起きれば、さらに深くなります。ガス代・MEVは含んでいません。</p>
+
+<h2>6. 考察</h2>
+<h3>① LBPは「配布」としては機能し、「価格発見」としては歪んでいた</h3>
+<p>70%の供給を3日間で539アドレスに配り、844 ETH（当時約$260万規模）を集めた点では配布装置として機能しました。しかし初期ETH側1.88 ETHという極端な薄さが開始11分で78倍のスパイクを生み、早期参加者ほど圧倒的に有利な構造でした。買いVWAPと売りVWAPの差は、LBP期間内ですでに「買って売り抜ける」動きが利益を上げていたことを示します。</p>
+<h3>② LBP組の売り圧は、もう過去のもの</h3>
+<p>購入者の89.6%は残高ゼロで、残っているのは純購入量の3.8%だけです。「LBP組が一斉に売る」シナリオの現実的な上限は17.72兆CAWで、価格インパクトは約−45〜−49%。痛いが致命傷ではない水準です。むしろ現在の売り圧リスクは、LBP組よりも、4位ホルダー（21.842兆）や各1%ホルダー7アドレス、MEXCウォレット残高（顧客資産の集計とみられ、単独主体の売りとは限らない）の側にあります。</p>
+<h3>③ 時価総額$709万の「出口」は$50万未満</h3>
+<p>DEX流動性の対価側合計は約$48万、CEX買い板はspotの50%以上で約$2.4万。つまり全ホルダーが出口に向かえば、回収できる総額は時価総額の1割にも届きません。これはCAW固有の欠陥というより、低流動性トークン全般の構造ですが、CAWは主プールLPがバーン済みで流動性が逃げない分、「薄いまま安定している」状態が続いています。価格は2022-06-04のATH（出典により$0.0000001642〜$0.000000186）から約−93%の位置にあります。</p>
+<h3>④ 歴史の傷跡</h3>
+<p>2022-10-27のTeam Financeロッカー事件でCAW流動性が抜かれた（損失は出典により$13M〜$15.8M、約$7M返還報道）こと、MEXC先物・Poloniex・HTX・Bitrueの上場廃止が続いたことは、流動性の細りと無関係ではないでしょう。旧開発（cawdevelopment）は2023-08で停止し、2024-04-17にGilgameshがフォークしてほぼ単独で継続。プロトコルはテストネット段階で、メインネット本稼働は未了です。トークンの価値は現状、プロトコルの実需ではなく、コミュニティの継続と流動性の維持に依存しています。</p>
+
+<h2>7. 方法と限界</h2>
+<ul>
+<li>LBPスワップはBalancer VaultのSwapイベントをpoolIdで全取得（block 14,581,670–14,650,000）。純流入・純流出はexit時残量と検算一致を確認済み。</li>
+<li>参加者はtx.fromベース。買いtxの最終受領先ベースの集計も別途作成（不一致37件、うち20件はUniswapペアへのアービトラージ流入）。</li>
+<li>現在価格・プール残高・ホルダーは公開RPC・DexScreener・GeckoTerminal・CoinGecko・Routescanで照合（2026-12-21 11:01–11:07 JST、基準block 26,675,641）。</li>
+<li>CEX板はMEXC・XT.COM・LBankの公開APIスナップショット。板は刻々と変わるため、アビあり数値はその時点の上限目安です。</li>
+<li>USD換算のうちLBP当時のものはETH/USD近似（DefiLlama履歴価格）。ETH/CAW量そのものはオンチェーン実測です。</li>
+<li>同ティッカーの別トークン「crow with knife」（Cronos発）と混同した集計表示が一部サイトに混入しています。本レポートはEthereumのCAWのみを対象としています。</li>
+</ul>
+<p>生データ: <a href="data/participants_by_tx_from.csv">LBP参加者541アドレス</a> ／ <a href="data/swaps.csv">LBPスワップ全1,338件</a> ／ <a href="data/pools.csv">全プール一覧</a> ／ <a href="data/holders_top100.csv">ホルダー上位100</a> ／ <a href="data/summary.json">LBP要約JSON</a></p>
+<p class="mut">本レポートはコミュニティによる調査であり、公式情報ではありません。投資助言ではありません。アドレスの同一主体性・意図については、オンチェーンで証明できる範囲を超えて断定していません。</p>
+</div></body></html>
