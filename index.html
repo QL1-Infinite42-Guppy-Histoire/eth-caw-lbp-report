@@ -36,15 +36,16 @@ th,td{padding:9px 12px}
 .navfoot{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px}
 .navfoot a{color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:48%}
 .home{height:100dvh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;max-width:920px;margin:0 auto;box-sizing:border-box}
-.home h1{font-size:1.3rem;margin:.2em 0;line-height:1.4}
+.home h1{font-size:1.18rem;margin:.15em 0;line-height:1.3}
 .home .sub{color:var(--mut);font-size:.8rem;margin:2px 0 12px;line-height:1.55;overflow-wrap:anywhere}
-.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:0}
-.menu a{display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
+.menu{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,minmax(0,1fr));gap:10px;min-height:0}
+.menu a{display:flex;flex-direction:column;justify-content:center;min-height:0;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 16px;color:var(--tx);text-decoration:none;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.32);min-width:0}
 .menu a:active{border-color:var(--acc)}
 .menu .t{font-weight:800;font-size:.98rem;overflow-wrap:anywhere}
 .menu .d{color:var(--mut);font-size:.76rem;margin-top:3px;overflow-wrap:anywhere}
 .menu a.wide{grid-column:1/-1;border-color:var(--acc)}
 .home .foot{color:var(--mut);font-size:.72rem;margin-top:12px;line-height:1.55}
+@media (max-height:900px){.home{padding:12px 14px 10px}.home h1{font-size:1.05rem}.home .sub{font-size:.72rem;margin-bottom:8px;line-height:1.4}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.menu .t{font-size:.88rem;line-height:1.3}.menu .d{font-size:.68rem;line-height:1.35}.home .foot{font-size:.64rem;margin-top:8px;line-height:1.4}}
 @media (max-height:640px){.home h1{font-size:1.08rem}.home .sub{font-size:.74rem;margin-bottom:8px}.menu .t{font-size:.86rem}.menu .d{font-size:.7rem}.menu{gap:8px}.menu a{border-radius:20px;padding:8px 12px}.home .foot{font-size:.66rem;margin-top:8px}}
 @media (max-width:380px){.menu{gap:8px}.menu a{padding:10px 12px;border-radius:20px}.home{padding:12px}}
 </style>
@@ -53,10 +54,10 @@ th,td{padding:9px 12px}
 <div class="home">
 <p class="sub" style="margin-bottom:0">Guppy's Guide 調査レポート（コミュニティによる調査・非公式）</p>
 <h1>ETH CAW 深掘りレポート<br>Balancer LBP組が全員売ったら、価格はいくらになるか</h1>
-<p class="sub">対象: Ethereum CAW <code>0xf3b9569F82B18aEf890De263B84189bd33EBe452</code>／項目をタップして開いてください。</p>
+<p class="sub">対象: Ethereum CAW <code>0xf3b9…Be452</code>／項目をタップしてください。</p>
 <nav class="menu">
 <a href="conclusion.html"><span class="t">結論</span><span class="d">539 → 56アドレス／全売り価格インパクト</span></a><a href="01.html"><span class="t">1. デプロイと初期配分</span><span class="d">666.67兆CAWの初期配分</span></a><a href="02.html"><span class="t">2. Balancer LBP の実態</span><span class="d">1,338スワップ全実績</span></a><a href="03.html"><span class="t">3. LBP参加者は誰で、今どうなっているか</span><span class="d">購入者539アドレスの現在</span></a><a href="04.html"><span class="t">4. 現在の価格と流動性プール</span><span class="d">主プールTVL約$93.6万</span></a><a href="05.html"><span class="t">5. 全売りシミュレーション</span><span class="d">17.72兆／464.35兆を売ったら</span></a><a href="06.html"><span class="t">6. 考察</span><span class="d">配布・売り圧・出口・歴史</span></a><a href="07.html"><span class="t">7. 方法と限界</span><span class="d">取得方法と限界・生データ</span></a><a class="wide" href="08.html"><span class="t">8. LBP組は取引所へ送ったか（流出先分類）</span><span class="d">直接送金・1ホップ・流出先分類（追加調査）</span></a>
 </nav>
-<p class="foot">実測日時: 2026-12-21 11:01–11:32 JST（8. は同日夜の追加調査）。数字は実測値で、推定・仮定にはその旨を明記しています。投資助言ではありません。</p>
+<p class="foot">実測: 2026-12-21（8. は同日夜の追加調査）。投資助言ではありません。</p>
 </div>
 </body></html>
